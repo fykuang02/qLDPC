@@ -10,6 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STUDIES = (
     ("stabilizer/13-6-3", "scripts/check.py"),
+    ("css/22-12-3", "scripts/check.py"),
+    ("css/22-12-3", "scripts/check_comparison.py"),
     ("css/23-13-3", "scripts/check.py"),
     ("css/24-14-3", "scripts/check.py"),
     ("css/24-14-3", "scripts/check_comparison.py"),
