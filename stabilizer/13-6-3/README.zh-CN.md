@@ -1,17 +1,21 @@
 # 13 比特非 CSS 稳定子码
 
-[English](README.md) · [候选码](data/candidate.json) · [原生种子](data/seed.json) · [生成元](data/generators.csv) · [坐标](data/sites.csv)
+[English](README.md) · [集中仓库](../../README.zh-CN.md) · [上榜版](evidence/submission.json) · [原始候选码](data/candidate.json) · [原生种子](data/seed.json) · [生成元](data/generators.csv) · [坐标](data/sites.csv)
 
-**2026 年 12 月 27 日已提交 PR [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372)。** 7 个独立校验编码 6 个逻辑比特。重量三逻辑算符 $X_3 Z_4 Z_{10}$ 给出 **d ≤ 3**，下方独立的本地穷举进一步证明 **d = 3**。原始见证记录保持不变。下方列出两个原始草稿和两份中间构造，正式参赛文件另行保存。
+**PR [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372) 于北京时间 2026 年 12 月 27 日 14:53:53 合并上榜。** [QEC Challenge 官网](https://qecchallenge.com/codes/13-6-3.html)署名 [@fykuang02](https://github.com/fykuang02)，显示几何分 **g = 0.115**、最大校验直径 **3.4641**。[官网索引](https://qecchallenge.com/codes/_index.json)将码距 **d = 3** 标为精确值 `exact`。
+
+7 个独立校验编码 6 个逻辑比特。参赛文件以重量三逻辑算符 $X_3 Z_4 Z_{10}$ 为见证，记录码距上界 **d ≤ 3**。下方独立的本地穷举也证明了 **d = 3**。两份原始草稿、两份中间构造和正式参赛文件均单独保留。
 
 | 版本 | 最大校验重 | 从种子出发的变换步数 | 核验记录 |
 | --- | --- | --- | --- |
 | 原生种子 | 10 | 0 | [本地验证报告](evidence/verified-seed.json) |
 | 搜索中间样本 w9 | 9 | 1 | [短筛选](data/transform9.json) |
 | 搜索中间样本 w8 | 8 | 3 | [短筛选](data/transform8.json) |
-| 研究候选 w7 | 7 | 10 | [变换记录](data/transform7.json) · [本地验证报告](evidence/verified-candidate.json) |
+| 上榜版 w7 | 7 | 10 | [变换记录](data/transform7.json) · [本地验证报告](evidence/verified-candidate.json) |
 
 ## QEC Challenge 参赛记录
+
+合并版本收录了[码文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/62ef38d080e26981a6bae8fa13cb025fc41a8b00/codes/13-6-3.json)、[求解器级证书](https://github.com/unitaryfoundation/qldpc-challenge/blob/62ef38d080e26981a6bae8fa13cb025fc41a8b00/certs/13-6-3.json)和[研究说明](https://github.com/unitaryfoundation/qldpc-challenge/blob/62ef38d080e26981a6bae8fa13cb025fc41a8b00/notes/13-6-3.md)。
 
 [参赛文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/e2659a1049b0fbdda73a11d1762982035e9a3173/codes/13-6-3.json)与[归档副本](evidence/submission.json)一致。选用十步变换版，校验重量依次为 6、6、6、6、7、7、7，单层最大直径 3.464105079，本地几何分 **0.115384154**。所有 127 个非恒等稳定子中仅有 4 个重量不超过 6，无法张成秩为 7 的群。因而对这个固定稳定子群，最大校验重量 7 已最优。
 
@@ -32,7 +36,7 @@
 | 种子 | 4 | 122 | 100 |
 | w9 | 4 | 102 | 94 |
 | w8 | 5 | 78 | 77 |
-| 候选 w7 | 6 | 78 | 77 |
+| 上榜版 w7 | 6 | 78 | 77 |
 
 在 w7 中，$Z_0 X_7 Z_{11}$ 与 $Z_2 X_5 X_8$ 的乘积恰好是第一行生成元，因此两者在逻辑比特上的作用相同。
 

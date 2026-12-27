@@ -1,17 +1,21 @@
 # 13-qubit non-CSS stabilizer code
 
-[中文说明](README.zh-CN.md) · [Candidate](data/candidate.json) · [Seed](data/seed.json) · [Generators](data/generators.csv) · [Sites](data/sites.csv)
+[中文说明](README.zh-CN.md) · [Collection](../../README.md) · [Board entry](evidence/submission.json) · [Original candidate](data/candidate.json) · [Seed](data/seed.json) · [Generators](data/generators.csv) · [Sites](data/sites.csv)
 
-**Submitted on 27 December 2026 in [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372).** The seven independent checks encode six logical qubits. A weight-three logical operator $X_3 Z_4 Z_{10}$ witnesses **d ≤ 3**. An independent local enumeration below proves **d = 3**. The archived witness-based reports are unchanged. The two original drafts are retained alongside the intermediate constructions and the separate competition file.
+**PR [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372) merged on 27 December 2026 at 06:53:53 UTC.** The [QEC Challenge entry](https://qecchallenge.com/codes/13-6-3.html) credits [@fykuang02](https://github.com/fykuang02) and displays **g = 0.115** and a maximum check diameter of **3.4641**. The [board index](https://qecchallenge.com/codes/_index.json) lists **d = 3** as `exact`.
+
+Seven independent checks encode six logical qubits. The submission records the upper bound **d ≤ 3** witnessed by $X_3 Z_4 Z_{10}$. The independent local enumeration below also establishes **d = 3**. We retain the two original drafts, two intermediate constructions and the competition file separately.
 
 | Variant | Maximum check weight | Recorded steps from seed | Evidence |
 | --- | --- | --- | --- |
 | Seed | 10 | 0 | [Local verifier report](evidence/verified-seed.json) |
 | Search sample w9 | 9 | 1 | [Short screen](data/transform9.json) |
 | Search sample w8 | 8 | 3 | [Short screen](data/transform8.json) |
-| Candidate w7 | 7 | 10 | [Transform](data/transform7.json) · [Local verifier report](evidence/verified-candidate.json) |
+| Board entry w7 | 7 | 10 | [Transform](data/transform7.json) · [Local verifier report](evidence/verified-candidate.json) |
 
-## QEC Challenge submission
+## QEC Challenge record
+
+The merged revision contains the [code](https://github.com/unitaryfoundation/qldpc-challenge/blob/62ef38d080e26981a6bae8fa13cb025fc41a8b00/codes/13-6-3.json), [solver certificate](https://github.com/unitaryfoundation/qldpc-challenge/blob/62ef38d080e26981a6bae8fa13cb025fc41a8b00/certs/13-6-3.json) and [research note](https://github.com/unitaryfoundation/qldpc-challenge/blob/62ef38d080e26981a6bae8fa13cb025fc41a8b00/notes/13-6-3.md).
 
 The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e2659a1049b0fbdda73a11d1762982035e9a3173/codes/13-6-3.json) matches the [archived copy](evidence/submission.json). The ten-move construction has row weights 6, 6, 6, 6, 7, 7, 7, single-layer diameter 3.464105079 and a local geometric score of **0.115384154**. Only four of the 127 nonidentity stabilizers have weight at most six. They cannot generate a rank-seven group. Thus seven is the smallest possible maximum generator weight for this particular group.
 
@@ -32,7 +36,7 @@ For each construction, the [check script](scripts/check.py) builds all 128 stabi
 | Seed | 4 | 122 | 100 |
 | w9 | 4 | 102 | 94 |
 | w8 | 5 | 78 | 77 |
-| Candidate w7 | 6 | 78 | 77 |
+| Board entry w7 | 6 | 78 | 77 |
 
 For example, in w7 the product of $Z_0 X_7 Z_{11}$ and $Z_2 X_5 X_8$ is the first generator. These two errors act identically on the logical qubits.
 

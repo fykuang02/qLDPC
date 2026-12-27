@@ -2,7 +2,9 @@
 
 [English](README.md) · [集中仓库](../../README.zh-CN.md) · [参赛码](evidence/submission.json) · [校验证书](evidence/submission-cert.json) · [投稿说明](evidence/submission-note.md) · [重放优化](layout/README.md)
 
-**2026 年 12 月 27 日通过 PR [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) 正式提交。** 使用 28 个物理比特编码 18 个逻辑比特。两种布局使用完全相同的校验矩阵、比特编号和码距见证。[官方提交文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json)与归档副本逐字节一致。
+**PR [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) 于北京时间 2026 年 12 月 27 日 14:53:58 合并上榜。** [QEC Challenge 官网](https://qecchallenge.com/codes/28-18-3.html)署名 [@fykuang02](https://github.com/fykuang02)，显示几何分 **g = 0.0913**、最大校验直径 **3.9896**。[官网索引](https://qecchallenge.com/codes/_index.json)将码距 **d = 3** 标为精确值 `exact`。按参赛坐标复算，几何分为 **g = 0.091345104**。
+
+这个码用 28 个物理比特编码 18 个逻辑比特。两种布局使用相同的校验矩阵、比特编号和码距见证。[PR 提交文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json)与[归档副本](evidence/submission.json)逐字节一致。合并版本收录了[码文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/3fb20bd306568d50f7a7071682b6f01457868469/codes/28-18-3.json)、[求解器级证书](https://github.com/unitaryfoundation/qldpc-challenge/blob/3fb20bd306568d50f7a7071682b6f01457868469/certs/28-18-3.json)和[研究说明](https://github.com/unitaryfoundation/qldpc-challenge/blob/3fb20bd306568d50f7a7071682b6f01457868469/notes/28-18-3.md)。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155)。** [官方回执](evidence/official-receipt.json)记录了 4,254,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量 9 及以上分区的前沿。
 
