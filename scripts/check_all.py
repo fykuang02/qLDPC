@@ -12,6 +12,7 @@ STUDIES = (
     ("stabilizer/13-6-3", "scripts/check.py"),
     ("css/23-13-3", "scripts/check.py"),
     ("css/24-14-3", "scripts/check.py"),
+    ("css/24-14-3", "scripts/check_comparison.py"),
     ("css/25-15-3", "scripts/check.py"),
     ("css/26-16-3", "scripts/check.py"),
     ("css/26-16-3", "runs/compare.py"),
@@ -135,6 +136,9 @@ def main():
     # Their dedicated study below checks all four, including the layer penalty.
     assert (len(paths), len(pairs)) == (14, 13)
     verify_receipt()
+    verify_pr("css/24-14-3", 18424,
+              "c7c1ffbda14cd3917315a44ef972fcae8b629604",
+              "230bcceb976559640948af8033c0af6499b0a568467dc8204604dca883c5a62b")
     verify_pr("css/23-13-3", 18416,
               "d9d62f2eaa1d1ef600afc98eb74de6a712981ac3",
               "2cfed8a0890902c4966543879f4d1ab700ec80c3077e6ec34bdd909b3b7147d3")

@@ -302,12 +302,28 @@ def check_sample(legal):
     print("30 connected candidates with disjoint triples. Both choices reproduced.")
 
 
+def check_unplaced(legal, bound):
+    """The best double-error count in the wider search, without a layout."""
+    v = read("data/unplaced.json")
+    z = read("data/seed-labels.json")[str(v["seed"])]
+    x = v["x"]
+    for a, b, c, d in v["switches"]:
+        assert x[a] ^ x[b] ^ x[c] ^ x[d] == 0
+        assert z[a] ^ z[b] ^ z[c] ^ z[d] == 0
+        z[a], z[b] = z[b], z[a]
+        z[c], z[d] = z[d], z[c]
+    assert z == v["z"] and "coordinates" not in v
+    _, _, profile = analyze_code("unplaced", v, legal, bound)
+    assert profile == (136, 994, 910)
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
     double_bound = css_bounds()
     legal = legal_sets()
     check_sample(legal)
+    check_unplaced(legal, double_bound)
     for name, expected in EXPECTED.items():
         data = read(f"data/{name}.json")
         checks, triples, spectrum = analyze_code(name, data, legal, double_bound)

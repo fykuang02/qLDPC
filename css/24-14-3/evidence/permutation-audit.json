@@ -1,0 +1,103 @@
+{
+ "against": "24-14-3",
+ "enum_budget": 10000000,
+ "first": "candidate",
+ "invariants": {
+  "first": {
+   "hull_X": 1,
+   "hull_X_weights": [
+    [
+     16,
+     1
+    ]
+   ],
+   "hull_Z": 1,
+   "hull_Z_weights": [
+    [
+     16,
+     1
+    ]
+   ],
+   "intersection": 0,
+   "intersection_weights": [],
+   "low_X": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "low_Z": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ],
+   "n": 24,
+   "rank_X": 5,
+   "rank_Z": 5,
+   "wmax": 11
+  },
+  "second": {
+   "hull_X": 0,
+   "hull_X_weights": [],
+   "hull_Z": 0,
+   "hull_Z_weights": [],
+   "intersection": 0,
+   "intersection_weights": [],
+   "low_X": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    6
+   ],
+   "low_Z": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    6
+   ],
+   "n": 24,
+   "rank_X": 5,
+   "rank_Z": 5,
+   "wmax": 11
+  }
+ },
+ "n": 24,
+ "reason": "hull dimensions differs in both orientations",
+ "second": "24-14-3",
+ "second_blob": "f2a230d36c8ca20e19d6e1c4e0928015e3cb073d",
+ "seconds": 0.0,
+ "verdict": "inequivalent"
+}
