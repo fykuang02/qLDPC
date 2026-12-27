@@ -1,0 +1,71 @@
+{
+  "official": {
+    "source_sha256": "6da9613aa7c860c1d47e68d51d4e42b0ef6d61204b167674ab7ebf2364a4b52b",
+    "n": 26,
+    "k": 16,
+    "ranks": {
+      "X": 5,
+      "Z": 5
+    },
+    "row_weights": {
+      "X": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "Z": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "commutation": "HX HZ^T = 0 mod 2",
+    "logical_pairs": 16,
+    "pairing": "LX LZ^T = I_16 mod 2",
+    "weight3": {
+      "XXX": 90,
+      "YYY": 23,
+      "ZZZ": 90
+    },
+    "weight3_total": 203,
+    "syndromes_through_weight_two": 992
+  },
+  "alternate": {
+    "source_sha256": "320c030722ad67568b42b71324fc13449943558b2de5e2d91a43faee3db360b6",
+    "n": 26,
+    "k": 16,
+    "ranks": {
+      "X": 5,
+      "Z": 5
+    },
+    "row_weights": {
+      "X": [
+        11,
+        12,
+        12,
+        12,
+        12
+      ],
+      "Z": [
+        11,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    "commutation": "HX HZ^T = 0 mod 2",
+    "logical_pairs": 16,
+    "pairing": "LX LZ^T = I_16 mod 2",
+    "weight3": {
+      "XXX": 90,
+      "ZZZ": 90
+    },
+    "weight3_total": 180,
+    "syndromes_through_weight_two": 981
+  }
+}

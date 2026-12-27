@@ -1,0 +1,53 @@
+{
+  "other-pairing.json": {
+    "milp": {
+      "name": "[[27,17,3]] CSS code from paired binary columns",
+      "d": 3,
+      "solver": "scipy/HiGHS MILP",
+      "sides": {
+        "X": {
+          "value": 3,
+          "exact": true,
+          "note": "no logical < 3 exists"
+        },
+        "Z": {
+          "value": 3,
+          "exact": true,
+          "note": "no logical < 3 exists"
+        }
+      },
+      "d_exact": true,
+      "tlim_per_solve": 120,
+      "verification": {
+        "level": "solver",
+        "checks_sha256": "83310432b72d44a50f7a9f0f0638a02a245f1216da6425da46fff33efb8e2821"
+      }
+    },
+    "sat": {
+      "name": "[[27,17,3]] CSS code from paired binary columns",
+      "d": 3,
+      "solver": "CryptoMiniSat 5.14 SAT",
+      "encoding": "selector",
+      "sides": {
+        "X": {
+          "value": 3,
+          "exact": true,
+          "status": "UNSAT",
+          "secs": 0.0,
+          "note": "no logical < 3 exists"
+        },
+        "Z": {
+          "value": 3,
+          "exact": true,
+          "status": "UNSAT",
+          "secs": 0.0,
+          "note": "no logical < 3 exists"
+        }
+      },
+      "tlim_per_solve": 120,
+      "logical_classes": 17,
+      "symmetry": false,
+      "d_exact": true
+    }
+  }
+}

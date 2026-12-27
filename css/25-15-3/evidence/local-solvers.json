@@ -1,0 +1,49 @@
+{
+  "milp": {
+    "name": "[[25,15,3]] CSS code with disjoint zero-sum triples",
+    "d": 3,
+    "solver": "scipy/HiGHS MILP",
+    "sides": {
+      "X": {
+        "value": 3,
+        "exact": true,
+        "note": "no logical < 3 exists"
+      },
+      "Z": {
+        "value": 3,
+        "exact": true,
+        "note": "no logical < 3 exists"
+      }
+    },
+    "d_exact": true
+  },
+  "sat": {
+    "name": "[[25,15,3]] CSS code with disjoint zero-sum triples",
+    "d": 3,
+    "solver": "CryptoMiniSat 5.14 SAT",
+    "encoding": "selector",
+    "sides": {
+      "X": {
+        "value": 3,
+        "exact": true,
+        "status": "UNSAT",
+        "secs": 0.0,
+        "note": "no logical < 3 exists"
+      },
+      "Z": {
+        "value": 3,
+        "exact": true,
+        "status": "UNSAT",
+        "secs": 0.0,
+        "note": "no logical < 3 exists"
+      }
+    },
+    "tlim_per_solve": 60,
+    "logical_classes": 15,
+    "symmetry": false,
+    "d_exact": true
+  },
+  "input_path": "data/alternate.json",
+  "qec_challenge_commit": "04a2832082509985570158c31eb4c922bf11e11a",
+  "scope": "Local solver results for this variant. No challenge review or leaderboard status is implied."
+}

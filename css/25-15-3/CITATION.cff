@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this repository with its commit hash and cite the QEC Challenge baseline separately when using it."
+type: software
+title: "A binary [[25,15,3]] CSS code with optimal check weight and 160 weight-three logical Paulis"
+authors:
+  - family-names: Kuang
+    given-names: Feng-Yuan
+    affiliation: Huazhong University of Science and Technology
+    website: "https://github.com/fykuang02"
+repository-code: "https://github.com/fykuang02/css-25-15-3"
+keywords:
+  - quantum error correction
+  - CSS codes
+  - stabilizer codes
+  - syndrome decoding

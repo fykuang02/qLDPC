@@ -1,0 +1,52 @@
+{
+  "moves": [
+    [
+      3,
+      11,
+      0,
+      1
+    ]
+  ],
+  "basis": [
+    96,
+    32,
+    5,
+    7,
+    4,
+    9,
+    16
+  ],
+  "profile": [
+    9,
+    9,
+    7,
+    6,
+    6,
+    5,
+    4
+  ],
+  "screen": {
+    "weight": 3,
+    "witness": {
+      "X": [
+        1,
+        2
+      ],
+      "Z": [
+        2,
+        4
+      ]
+    },
+    "trials": 50,
+    "seconds": 0.004,
+    "backend": "numpy 2.4.6",
+    "batch": 4096,
+    "k_sub": null,
+    "pair_top": 16,
+    "seed": 10000,
+    "n": 13,
+    "k": 6,
+    "normalizer_rows": 19,
+    "discarded": 0
+  }
+}

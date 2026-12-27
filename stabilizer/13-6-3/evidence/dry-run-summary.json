@@ -1,0 +1,40 @@
+{
+  "stage": "dry-run",
+  "slug": "13-6-3",
+  "entry": {
+    "slug": "13-6-3",
+    "n": 13,
+    "k": 6,
+    "d": 3,
+    "code_type": "stabilizer",
+    "eff": 4.154,
+    "w": 7,
+    "locality_class": "local-2d-single",
+    "weight_class": "weight-8"
+  },
+  "earned_distance": {
+    "P": {
+      "value": 3,
+      "tier": "upper_bound"
+    },
+    "d": {
+      "value": 3,
+      "tier": "upper_bound"
+    }
+  },
+  "search_depth": {
+    "candidate_samples": 20000,
+    "peers": [],
+    "peers_without_depth": 1,
+    "factor": 10,
+    "shallow_relative_to_peer": false
+  },
+  "novelty": {
+    "board_advancing": true,
+    "dominated_by": [],
+    "ties": []
+  },
+  "dry_run": true,
+  "ok": true,
+  "exit_code": 0
+}

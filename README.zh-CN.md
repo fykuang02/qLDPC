@@ -1,0 +1,39 @@
+# qLDPC
+
+**小规模量子纠错码、平面布局与解码** · [English](README.md)
+
+Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02)
+
+用有限数量的校验能编码多少个逻辑比特？为了缩小布局直径、减少低重量逻辑错误或改善纠错表现，应该怎样选码？这里收录的 CSS 码均使用 5 行 X 校验和 5 行 Z 校验，另有一组 13 比特的一般稳定子码。
+
+## 码表
+
+点开各行可查看构造、坐标、验证证据和复现方法。表中两条上榜记录采用 2026 年 12 月 27 日 QEC Challenge 页面显示的几何分。其余几何分均为本地计算值。
+
+| 物理比特 → 逻辑比特 | 最大校验重量 | 重量三逻辑 Pauli 数 | 竞赛记录与研究状态 |
+|---|---:|---|---|
+| [25 → 15](css/25-15-3/README.zh-CN.md) | 11 | 上榜版 175，备选版 **160** | [官网 g = 0.0996](https://qecchallenge.com/codes/25-15-3.html) · [#16747](https://github.com/unitaryfoundation/qldpc-challenge/pull/16747) · [布局更新 #16832](https://github.com/unitaryfoundation/qldpc-challenge/pull/16832) |
+| [26 → 16](css/26-16-3/README.zh-CN.md) | 12 | 上榜版 203，备选版 **180** | [官网 g = 0.109](https://qecchallenge.com/codes/26-16-3.html) · [#17197](https://github.com/unitaryfoundation/qldpc-challenge/pull/17197) |
+| [27 → 17](css/27-17-3/README.zh-CN.md) | 13 | 选定版 230，紧凑版 235，初始版 225 | 选定投稿版，本地 g = 0.104656390 |
+| [28 → 18](css/28-18-3/README.zh-CN.md) | 14 | 270 | 本地研究 |
+| [13 → 6](stabilizer/13-6-3/README.zh-CN.md) | 10 → 7 | 已给出重量三见证 | 本地研究，码距上界为 3 |
+
+## 哪些指标已经达到最优？
+
+[25 比特证明](css/25-15-3/proof.md)、[26 比特证明](css/26-16-3/proof.md)和 [27 比特证明](css/27-17-3/note.md)给出了最大校验重量的紧下界。每条结论适用于物理比特数不超过该行、逻辑比特数不少于该行、码距至少为三的二元 CSS 码，允许简并。在对应的校验重量上限下，25 和 26 比特备选版还分别达到了 **160** 和 **180** 的重量三逻辑错误下界。这里逐个计算物理 Pauli 算符，忽略整体相位，排除稳定子。
+
+重量三逻辑错误更少，解码表现未必更好。假设综合征测量无误，使用各自的解码表，26 比特上榜版在 2,925 种双错中能纠正 913 种，备选版能纠正 902 种。27 比特选定版和紧凑版都能纠正 3,159 种双错中的 928 种。我们选择了重量三逻辑错误少 5 个的版本，几何分相应降低约 0.037%。[三版比较](css/27-17-3/README.zh-CN.md)给出了退极化噪声下失败率的精确比较。平面布局来自数值搜索，尚无全局最优性证明。
+
+## 一键复核
+
+使用 Python 3.10 或更高版本，在仓库根目录运行下列命令。默认只用标准库，请保留断言。
+
+```sh
+python -B scripts/check_all.py
+```
+
+[统一脚本](scripts/check_all.py)核对 14 份 CSS 数据文件，对应 13 组不同的有序校验矩阵。25 比特原布局与紧凑布局共用矩阵。矩阵表示不同仍有可能是等价码。[26 比特其他矩阵](css/26-16-3/variants/README.md)和 [27 比特其他矩阵](css/27-17-3/variants/README.md)各保留每组矩阵的代表布局。脚本输出重量至多二的错误覆盖的综合征数 B、最大校验直径 r 和这些单层布局的几何分 $g=4kd^2/(nr^4)$，随后执行各目录的复核脚本。[重放布局优化](css/27-17-3/layout/README.md)及重跑外部求解器需另装依赖。
+
+## 来源与署名
+
+引用时请使用 [CITATION.cff](CITATION.cff) 并注明提交号和对应目录。引用竞赛结果时请另附官网记录与 PR。[25 比特原仓库](https://github.com/fykuang02/css-25-15-3/tree/7f19fa3c389696756b65bb2234cebebf82cd96b0)保留原有引用地址。竞赛规则与验证工具见 [QEC Challenge](https://github.com/unitaryfoundation/qldpc-challenge)。研究、代码和文档使用 Codex 中的 GPT-6 辅助完成。

@@ -1,0 +1,39 @@
+# qLDPC
+
+**Small quantum codes, planar layouts and decoding** · [中文首页](README.zh-CN.md)
+
+Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02)
+
+This collection asks how much we can encode with a small number of checks, and what changes when we optimize the layout or the decoder. Each CSS construction here uses five X and five Z checks. The separate 13-qubit study uses general stabilizers.
+
+## Code index
+
+Follow a length to find the matrices, coordinates, evidence and reproduction instructions. The two board values below are displayed by the QEC Challenge as of 27 December 2026. All other scores in this repository are local calculations unless explicitly identified as board records.
+
+| Study | Maximum check weight | Weight-three logical Paulis | QEC Challenge record |
+|---|---:|---|---|
+| [25 physical, 15 logical](css/25-15-3/README.md) | 11 | 175 on board · **160** alternative | [g = 0.0996](https://qecchallenge.com/codes/25-15-3.html) · [#16747](https://github.com/unitaryfoundation/qldpc-challenge/pull/16747) · [layout #16832](https://github.com/unitaryfoundation/qldpc-challenge/pull/16832) |
+| [26 physical, 16 logical](css/26-16-3/README.md) | 12 | 203 on board · **180** alternative | [g = 0.109](https://qecchallenge.com/codes/26-16-3.html) · [#17197](https://github.com/unitaryfoundation/qldpc-challenge/pull/17197) |
+| [27 physical, 17 logical](css/27-17-3/README.md) | 13 | 230 selected · 235 tight · 225 initial | Selected for submission · local g = 0.104656390 |
+| [28 physical, 18 logical](css/28-18-3/README.md) | 14 | 270 | Local study |
+| [13 physical, 6 logical](stabilizer/13-6-3/README.md) | 10 → 7 | Weight-three witness only | Local study · distance at most 3 |
+
+### What is optimal?
+
+The [25-qubit](css/25-15-3/docs/proof.en.md), [26-qubit](css/26-16-3/docs/proof.en.md) and [27-qubit](css/27-17-3/note.md) arguments prove tight bounds on maximum check weight. Each bound applies to binary CSS codes with distance at least three, at most the stated physical length and at least the stated logical dimension, including degenerate codes. Under the corresponding check cap, **160 and 180** are also sharp lower bounds on the number of weight-three logical Paulis at 25 and 26 qubits. We count physical Paulis up to global phase, excluding stabilizers.
+
+Fewer logical triples alone need not improve decoding. At 26 qubits, with perfect syndrome measurements and the documented recovery tables, the board entry corrects 913 of 2,925 weight-two errors. The alternative corrects 902. At 27 qubits, the selected design and the tight layout both correct 928 of 3,159. We chose five fewer logical triples at a cost of about 0.037% in geometric efficiency. The [comparison](css/27-17-3/README.md) gives the exact dependence on depolarizing noise. The layouts are numerical search results.
+
+## Reproduce
+
+Run with Python 3.10 or later and assertions enabled. The default check uses only the standard library.
+
+```sh
+python -B scripts/check_all.py
+```
+
+The [collection check](scripts/check_all.py) verifies 14 CSS data files, covering 13 distinct ordered matrix pairs. The two submitted 25-qubit placements share their checks. Matrix differences do not establish inequivalence. Additional [26-qubit](css/26-16-3/variants/README.md) and [27-qubit](css/27-17-3/variants/README.md) matrices retain one representative placement each. The check prints the number B of syndromes reached through weight two, largest check diameter r and planar score $g=4kd^2/(nr^4)$ for these single-layer layouts. It also runs the individual studies. Numerical [layout replay](css/27-17-3/layout/README.md) and external solver reruns are optional.
+
+## Sources and attribution
+
+Use [CITATION.cff](CITATION.cff) and include the commit and code directory. For board results, cite the linked entry and PR separately. The [original 25-qubit archive](https://github.com/fykuang02/css-25-15-3/tree/7f19fa3c389696756b65bb2234cebebf82cd96b0) remains available. The [QEC Challenge repository](https://github.com/unitaryfoundation/qldpc-challenge) supplies the submission rules and verification tools. GPT-6 in Codex assisted with the research, software and documentation.

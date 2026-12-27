@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the collection at a specific commit and give the code directory. Cite the QEC Challenge entry separately where applicable."
+type: software
+title: "qLDPC: Small quantum codes, planar layouts and decoding"
+authors:
+  - family-names: Kuang
+    given-names: Feng-Yuan
+    affiliation: Huazhong University of Science and Technology
+    website: "https://github.com/fykuang02"
+repository-code: "https://github.com/fykuang02/qLDPC"
+keywords:
+  - quantum error correction
+  - CSS codes
+  - stabilizer codes
+  - syndrome decoding
