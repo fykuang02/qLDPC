@@ -8,6 +8,8 @@
 
 [参赛文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/codes/27-17-3.json)与[归档副本](evidence/submission.json)逐字节一致。相较于本地研究版，官方工具更新了名称和来源字段，省去了可由坐标复算的半径字段。校验矩阵、有序坐标和码距见证均保持一致。另见[求解器证书](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/certs/27-17-3.json)与[研究说明](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/notes/27-17-3.md)。
 
+**官方验证已通过。** 12 月 27 日，[PR 检查](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52066571223)和[主验证](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52066571237)均成功。主验证的[原始回执](evidence/official-receipt.json)确认参数为 [[27,17,3]]，结构检查通过，距离搜索执行了 4,236,000 次快速试验，未找到重量低于 3 的逻辑算符。回执未发现指纹或 WL 签名重复，将该码判为推进单层二维分区前沿的候选。回执仅证明当次验证结果，合并与官网收录请分别核对 PR 和榜单。
+
 ![27 个物理比特的位置及两组校验矩阵。五种颜色表示五组列交换。](figures/layout-matrices.png)
 
 左图圆内为物理比特编号，实线连接最近的一对比特，虚线给出同一校验中的最大距离。右图大点表示矩阵元素 1，列标签按第 0 行为最低位换算成十进制数。例如第 4 和 23 列交换了标签 21 和 7。在本目录安装好 Matplotlib 后，运行 `python -B figures/plot.py` 即可[重画此图](figures/plot.py)。

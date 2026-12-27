@@ -1,4 +1,5 @@
 """Check the CSS archive, then run the individual studies with the same Python."""
+import hashlib
 import json
 import subprocess
 import sys
@@ -74,6 +75,30 @@ def verify_css(path):
     return (n, tuple(x), tuple(z))
 
 
+def verify_receipt():
+    folder = ROOT / "css/27-17-3"
+    evidence = folder / "evidence"
+    source = (evidence / "submission.json").read_bytes()
+    raw = (evidence / "official-receipt.json").read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == (
+        "652ac8c06db1b5e54d4aa8031e5c533f6b5ef40c29b6b18d25d7798ff2cf4296"
+    )
+    receipt = json.loads(raw)
+    who = receipt["submission"]
+    assert who["pull_request"] == 18371 and who["pr_author"] == "fykuang02"
+    assert who["head_sha"] == "a74af9d113ca7aa6806aaf2c7636cfb127cae7e7"
+    assert who["sha256"] == hashlib.sha256(source).hexdigest()
+    doc = json.loads(source)
+    candidate = json.loads((folder / "data/candidate.json").read_bytes())
+    assert doc["checks"] == candidate["checks"] and doc["distance"] == candidate["distance"]
+    assert doc["locality"]["coordinates"] == candidate["locality"]["coordinates"]
+    assert [receipt["computed"][k] for k in ("n", "k", "d")] == [27, 17, 3]
+    run = receipt["trusted_validation"]
+    assert run["structural_result"] == "passed" and run["distance_gate"]["refuted"] is False
+    assert receipt["frontier"]["board_advancing"] is True
+    print("PR #18371 receipt and submission hashes match the archived inputs.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -82,6 +107,7 @@ def main():
                    if "checks" in json.loads(p.read_bytes()))
     pairs = {verify_css(p) for p in paths}
     assert (len(paths), len(pairs)) == (14, 13)
+    verify_receipt()
     for folder, command in STUDIES:
         print(f"\n{folder} / {command}", flush=True)
         subprocess.run([sys.executable, "-B", command], cwd=ROOT / folder, check=True)
