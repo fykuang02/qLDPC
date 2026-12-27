@@ -141,6 +141,9 @@ def main():
     # Their dedicated study below checks all four, including the layer penalty.
     assert (len(paths), len(pairs)) == (14, 13)
     verify_receipt()
+    verify_pr("css/21-11-3", 18442,
+              "e3609460b25a6ff11e979ce6e78679f5d18bdf2e",
+              "53b7412c04bf72158498401f018482ca18735c4862786643e0ca41ce2e5a565f")
     verify_pr("css/22-12-3", 18430,
               "44811c28b18f8b1bc97e70aa245403294561fb38",
               "3a487a6d8cc382f2fc4c0204e79904596db9de7473f17e5575b8ab31d16e21a1")

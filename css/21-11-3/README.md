@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The local single-layer geometric score is **0.111580669**.
+**Competition record**  Submitted in PR [#18442](https://github.com/unitaryfoundation/qldpc-challenge/pull/18442). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e3609460b25a6ff11e979ce6e78679f5d18bdf2e/codes/21-11-3.json) matches this archive. The local single-layer geometric score is **0.111580669**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52157086618).** The [receipt](evidence/official-receipt.json) records 4,128,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weights of nine or more.
 
 We can encode 11 logical qubits in 21 sites with ten weight-nine checks. Two quantities attain [proved lower bounds](proof.md) for binary CSS codes with $n\le21$, $k\ge11$, $d\ge3$. The minimum possible maximum check weight is **9**. With this cap, the fewest weight-three logical Paulis is **88**. The selected design also corrects **29 more double errors** than its starting point at the same geometric score.
 
