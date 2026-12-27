@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STUDIES = (
     ("stabilizer/13-6-3", "scripts/check.py"),
     ("css/23-13-3", "scripts/check.py"),
+    ("css/24-14-3", "scripts/check.py"),
     ("css/25-15-3", "scripts/check.py"),
     ("css/26-16-3", "scripts/check.py"),
     ("css/26-16-3", "runs/compare.py"),
