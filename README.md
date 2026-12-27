@@ -8,13 +8,13 @@ This collection asks how much we can encode with a small number of checks, and w
 
 ## Code index
 
-Follow a length to find the matrices, coordinates, evidence and reproduction instructions. The two board values below are displayed by the QEC Challenge as of 27 December 2026. All other scores in this repository are local calculations unless explicitly identified as board records.
+Follow a length to find the matrices, coordinates, evidence and reproduction instructions. Board scores use QEC Challenge display precision on 27 December 2026. All other scores in this repository are local calculations unless explicitly identified as board records.
 
 | Study | Maximum check weight | Weight-three logical Paulis | QEC Challenge record |
 |---|---:|---|---|
 | [25 physical, 15 logical](css/25-15-3/README.md) | 11 | 175 on board · **160** alternative | [g = 0.0996](https://qecchallenge.com/codes/25-15-3.html) · [#16747](https://github.com/unitaryfoundation/qldpc-challenge/pull/16747) · [layout #16832](https://github.com/unitaryfoundation/qldpc-challenge/pull/16832) |
 | [26 physical, 16 logical](css/26-16-3/README.md) | 12 | 203 on board · **180** alternative | [g = 0.109](https://qecchallenge.com/codes/26-16-3.html) · [#17197](https://github.com/unitaryfoundation/qldpc-challenge/pull/17197) |
-| [27 physical, 17 logical](css/27-17-3/README.md) | 13 | 230 selected · 235 tight · 225 initial | [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52066571237) · local g = 0.104656390 |
+| [27 physical, 17 logical](css/27-17-3/README.md) | 13 | 230 selected · 235 tight · 225 initial | [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) · [g = 0.105](https://qecchallenge.com/codes/27-17-3.html) |
 | [28 physical, 18 logical](css/28-18-3/README.md) | 14 | 270 | Local study |
 | [13 physical, 6 logical](stabilizer/13-6-3/README.md) | 10 → 7 | 122 seed · 78 selected, 77 classes | Local enumeration · exact distance 3 |
 

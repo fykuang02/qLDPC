@@ -8,13 +8,13 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 
 ## 码表
 
-点开各行可查看构造、坐标、验证证据和复现方法。表中两条上榜记录采用 2026 年 12 月 27 日 QEC Challenge 页面显示的几何分。其余几何分均为本地计算值。
+点开各行可查看构造、坐标、验证证据和复现方法。表中上榜记录采用 2026 年 12 月 27 日 QEC Challenge 页面显示的几何分。其余几何分均为本地计算值。
 
 | 物理比特 → 逻辑比特 | 最大校验重量 | 重量三逻辑 Pauli 数 | 竞赛记录与研究状态 |
 |---|---:|---|---|
 | [25 → 15](css/25-15-3/README.zh-CN.md) | 11 | 上榜版 175，备选版 **160** | [官网 g = 0.0996](https://qecchallenge.com/codes/25-15-3.html) · [#16747](https://github.com/unitaryfoundation/qldpc-challenge/pull/16747) · [布局更新 #16832](https://github.com/unitaryfoundation/qldpc-challenge/pull/16832) |
 | [26 → 16](css/26-16-3/README.zh-CN.md) | 12 | 上榜版 203，备选版 **180** | [官网 g = 0.109](https://qecchallenge.com/codes/26-16-3.html) · [#17197](https://github.com/unitaryfoundation/qldpc-challenge/pull/17197) |
-| [27 → 17](css/27-17-3/README.zh-CN.md) | 13 | 选定版 230，紧凑版 235，初始版 225 | [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52066571237)，本地 g = 0.104656390 |
+| [27 → 17](css/27-17-3/README.zh-CN.md) | 13 | 选定版 230，紧凑版 235，初始版 225 | [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) · [官网 g = 0.105](https://qecchallenge.com/codes/27-17-3.html) |
 | [28 → 18](css/28-18-3/README.zh-CN.md) | 14 | 270 | 本地研究 |
 | [13 → 6](stabilizer/13-6-3/README.zh-CN.md) | 10 → 7 | 种子 122，候选 78，分属 77 个逻辑类 | 本地穷举，精确码距 3 |
 
