@@ -12,6 +12,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 
 | 物理比特 → 逻辑比特 | 最大校验重量 | 重量三逻辑 Pauli 数 | 竞赛记录与研究状态 |
 |---|---:|---|---|
+| [21 → 11](css/21-11-3/README.zh-CN.md) | 9 | 三版均达到 **88** | 本地 g = 0.111580669 |
 | [22 → 12](css/22-12-3/README.zh-CN.md) | 10 | 三版均达到 **100** | [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52149490159) · 本地 g = 0.116191440 |
 | [23 → 13](css/23-13-3/README.zh-CN.md) | 10 | 三版均达到 **122** | [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52134927428) · 本地 g = 0.120401275 |
 | [24 → 14](css/24-14-3/README.zh-CN.md) | 11 | 三版均达到 **136** | [#18424](https://github.com/unitaryfoundation/qldpc-challenge/pull/18424) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52142183367) · 本地 g = 0.124260290 |
@@ -25,7 +26,9 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 
 ## 哪些指标已经达到最优？
 
-[22 比特证明](css/22-12-3/proof.zh-CN.md)、[23 比特证明](css/23-13-3/README.zh-CN.md)、[24 比特证明](css/24-14-3/README.zh-CN.md)、[25 比特证明](css/25-15-3/proof.md)、[26 比特证明](css/26-16-3/proof.md)、[27 比特证明](css/27-17-3/note.md)、[28 比特证明](css/28-18-3/evidence/submission-note.md)、[29 比特证明](css/29-19-3/evidence/submission-note.md)和 [30 比特证明](css/30-20-3/evidence/submission-note.md)给出了最大校验重量的紧下界。每条结论适用于物理比特数不超过该行、逻辑比特数不少于该行、码距至少为三的二元 CSS 码，允许简并。在对应的校验重量上限下，22 至 24 比特各三版、25 和 26 比特备选版、30 比特选定版和连通版分别达到了 **100**、**122**、**136**、**160**、**180** 和 **280** 的重量三逻辑错误下界。这里逐个计算物理 Pauli 算符，忽略整体相位，排除稳定子。
+[21 比特证明](css/21-11-3/README.zh-CN.md)、[22 比特证明](css/22-12-3/proof.zh-CN.md)、[23 比特证明](css/23-13-3/README.zh-CN.md)、[24 比特证明](css/24-14-3/README.zh-CN.md)、[25 比特证明](css/25-15-3/proof.md)、[26 比特证明](css/26-16-3/proof.md)、[27 比特证明](css/27-17-3/note.md)、[28 比特证明](css/28-18-3/evidence/submission-note.md)、[29 比特证明](css/29-19-3/evidence/submission-note.md)和 [30 比特证明](css/30-20-3/evidence/submission-note.md)给出了最大校验重量的紧下界。每条结论适用于物理比特数不超过该行、逻辑比特数不少于该行、码距至少为三的二元 CSS 码，允许简并。在对应的校验重量上限下，21 至 24 比特各三版、25 和 26 比特备选版、30 比特选定版和连通版分别达到了 **88**、**100**、**122**、**136**、**160**、**180** 和 **280** 的重量三逻辑错误下界。这里逐个计算物理 Pauli 算符，忽略整体相位，排除稳定子。
+
+[21 比特码](css/21-11-3/README.zh-CN.md)的三版几何分相同。选定版将可纠正的双错从 797 种提高到 826 种，并使十行校验都能沿最近邻连通。备选版将桥边数从选定版的 38 条降到 24 条，可纠正的双错相应减少 10 种。
 
 22 比特码在最大校验重量 10 和重量三逻辑 Pauli 数 100 同时取等的条件下，还达到重量四逻辑 Pauli 数的紧下界 **685**。两个连通设计的稳定子重量枚举式相同，能纠正的双错分别为 889 和 887 种。[三版比较](css/22-12-3/README.zh-CN.md)给出完整数据。
 
@@ -39,7 +42,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 python -B scripts/check_all.py
 ```
 
-[统一脚本](scripts/check_all.py)先核对 25 至 28 比特的 14 份 CSS 研究布局，对应 13 组不同的有序校验矩阵。另从初始坐标重建 [28 比特参赛布局](css/28-18-3/layout/README.md)。25 比特原布局与紧凑布局共用矩阵。矩阵表示不同仍有可能是等价码。[26 比特其他矩阵](css/26-16-3/variants/README.md)和 [27 比特其他矩阵](css/27-17-3/variants/README.md)各保留每组矩阵的代表布局。脚本输出重量至多二的错误覆盖的综合征数 B、最大校验直径 r 和这些单层布局的几何分 $g=4kd^2/(nr^4)$，随后执行各目录的复核脚本，包括 22 至 24 比特的九个版本，以及 29、30 比特双层布局。[重放布局优化](css/27-17-3/layout/README.md)及重跑外部求解器需另装依赖。
+[统一脚本](scripts/check_all.py)先核对 25 至 28 比特的 14 份 CSS 研究布局，对应 13 组不同的有序校验矩阵。另从初始坐标重建 [28 比特参赛布局](css/28-18-3/layout/README.md)。25 比特原布局与紧凑布局共用矩阵。矩阵表示不同仍有可能是等价码。[26 比特其他矩阵](css/26-16-3/variants/README.md)和 [27 比特其他矩阵](css/27-17-3/variants/README.md)各保留每组矩阵的代表布局。脚本输出重量至多二的错误覆盖的综合征数 B、最大校验直径 r 和这些单层布局的几何分 $g=4kd^2/(nr^4)$，随后执行各目录的复核脚本，包括 21 至 24 比特的十二个版本，以及 29、30 比特双层布局。[重放布局优化](css/27-17-3/layout/README.md)及重跑外部求解器需另装依赖。
 
 ## 来源与署名
 
