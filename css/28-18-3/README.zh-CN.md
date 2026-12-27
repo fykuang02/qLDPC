@@ -2,7 +2,9 @@
 
 [English](README.md) · [集中仓库](../../README.zh-CN.md) · [参赛码](evidence/submission.json) · [校验证书](evidence/submission-cert.json) · [投稿说明](evidence/submission-note.md) · [重放优化](layout/README.md)
 
-**2026 年 12 月 27 日通过 PR [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) 正式提交。** 使用 28 个物理比特编码 18 个逻辑比特。两种布局使用完全相同的校验矩阵、比特编号和码距见证。[官方提交文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json)与归档副本逐字节一致。审核进度见[验证流程](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155)。
+**2026 年 12 月 27 日通过 PR [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) 正式提交。** 使用 28 个物理比特编码 18 个逻辑比特。两种布局使用完全相同的校验矩阵、比特编号和码距见证。[官方提交文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json)与归档副本逐字节一致。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155)。** [官方回执](evidence/official-receipt.json)记录了 4,254,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量 9 及以上分区的前沿。
 
 | 本地复算 | [原布局](data/candidate.json) | [参赛布局](evidence/submission.json) |
 |---|---:|---:|

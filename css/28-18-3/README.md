@@ -2,7 +2,9 @@
 
 [中文说明](README.zh-CN.md) · [Collection](../../README.md) · [Submission](evidence/submission.json) · [Certificate](evidence/submission-cert.json) · [Research note](evidence/submission-note.md) · [Replay](layout/README.md)
 
-**Submitted in [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) on 27 December 2026.** The code encodes 18 logical qubits in 28 physical qubits. Both placements use the same ordered matrices and distance witnesses. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json) and archived copy agree byte-for-byte. See the [verification run](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155).
+**Submitted in [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) on 27 December 2026.** The code encodes 18 logical qubits in 28 physical qubits. Both placements use the same ordered matrices and distance witnesses. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json) and archived copy agree byte-for-byte.
+
+**[Official verification passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155).** The [receipt](evidence/official-receipt.json) records 4,254,000 fast RIS trials with no logical error of weight below three. The verifier found no fingerprint or WL match and marked the code as advancing the single-layer 2D frontier for check weights of nine or more.
 
 | Local calculation | [Initial layout](data/candidate.json) | [Submitted layout](evidence/submission.json) |
 |---|---:|---:|

@@ -129,6 +129,9 @@ def main():
     pairs = {verify_css(p) for p in paths}
     assert (len(paths), len(pairs)) == (14, 13)
     verify_receipt()
+    verify_pr("css/28-18-3", 18373,
+              "2aa4e19c22d4d31730c889a7488aa0229d9882b7",
+              "47f0bcec4adbd5f2f4fe608ccac9f979d51553eb348e589ac29467764f2bf362")
     verify_pr("stabilizer/13-6-3", 18372,
               "e2659a1049b0fbdda73a11d1762982035e9a3173",
               "71e29610716bac592a208b40d7990ccd7269a9ea155d8d10bc41f7a6d280cafc")
