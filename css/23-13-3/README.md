@@ -4,7 +4,9 @@
 
 Ten checks of weight ten encode 13 logical qubits in 23 physical qubits at exact distance three. Each check connects ten sites by nearest-neighbor steps in one plane. Among binary CSS codes of these dimensions and distance at least three, **ten is the minimum possible maximum check weight**. With this cap, the design achieves the minimum of **122 weight-three logical Paulis**.
 
-**Competition record**  The local geometric score is **0.120401275** in the single-layer cell.
+**Competition record**  Submitted in PR [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/d9d62f2eaa1d1ef600afc98eb74de6a712981ac3/codes/23-13-3-b.json) matches this archive. The local geometric score is **0.120401275** in the single-layer cell.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52134927428).** The [receipt](evidence/official-receipt.json) records 4,164,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weights of nine or more.
 
 ![Single-layer placement and matrices with the first X and Z checks highlighted](figures/layout.png)
 
@@ -21,7 +23,9 @@ Ten checks of weight ten encode 13 logical qubits in 23 physical qubits at exact
 | Local geometric score | 0.097194397 | 0.120401275 | 0.120401275 |
 | Spanning-tree cost, total / worst | 20 / 3 | 0 / 0 | 0 / 0 |
 
-The score increased by **23.88%** from the first feasible pair of matrices and placement. Among 35 connected candidates, the selected one gave the highest observed number of correctable doubles. It corrects seven more than the alternative with eight fewer weight-four logical Paulis. This assumes perfect syndrome measurement and a decoder that corrects every single error, then chooses one double per remaining occupied syndrome. Distinct doubles cannot differ by a stabilizer here.
+The score increased by **23.88%** from the first feasible pair of matrices and placement. Among [35 connected candidates](data/connected-sample.json), the selected one gave the highest observed number of correctable doubles. It corrects seven more than the alternative with eight fewer weight-four logical Paulis. This assumes perfect syndrome measurement and a decoder that corrects every single error, then chooses one double per remaining occupied syndrome. Distinct doubles cannot differ by a stabilizer here.
+
+The 35 designs give 34 different ordered matrix pairs before any equivalence testing. The first four came from the initial joint search and 31 from the second search. The check script tests connectivity and error counts for each one. Only the selected design reached 852 correctable doubles. Four designs tied at 831 weight-four logicals. Of these, the alternative corrects the most doubles.
 
 The earlier [unrestricted CSS entry](https://github.com/unitaryfoundation/qldpc-challenge/blob/9a89fa19101f89b813f153e024405e6ad23de6e9/codes/23-13-3.json) has maximum check weight 12 and no coordinates. Its 119 weight-three logical Paulis are below the bound that applies under the stricter cap of ten. The new entry uses different matrices. The geometric score, weight-four count and double-error coverage are empirical results.
 

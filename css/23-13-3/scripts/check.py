@@ -235,11 +235,53 @@ def compare_submission(data, checks, triples):
     print("Submission, witnesses, certificate hash and both solver records agree.")
 
 
+def check_sample(legal):
+    """Recompute both selection metrics and verify connectivity on the lattice."""
+    data = read("data/connected-sample.json")
+    assert len(data) == 35 and len({v["source"] for v in data}) == 35
+    assert len({(tuple(v["x"]), tuple(v["z"])) for v in data}) == 34
+    for v in data:
+        x, z = v["x"], v["z"]
+        assert len(x) == len(z) == N and legal[frozenset(x)] == legal[frozenset(z)] == 61
+        hx, hz = supports(x), supports(z)
+        assert all(len(set(a) & set(b)) % 2 == 0 for a in hx for b in hz)
+        assert all((x[i] ^ x[j] ^ x[k]) or (z[i] ^ z[j] ^ z[k])
+                   for i, j, k in combinations(range(N), 3))
+        points = v["indices"]
+        assert len(points) == len(set(map(tuple, points))) == N
+
+        def distance2(i, j):
+            a = points[i][0] - points[j][0]
+            b = points[i][1] - points[j][1]
+            return a*a + a*b + b*b
+
+        # Exact triangular lattice units before the six-decimal embedding.
+        assert max(distance2(i, j) for row in hx + hz for i, j in combinations(row, 2)) == 13
+        for row in hx + hz:
+            reached = {row[0]}
+            for _ in range(len(row) - 1):
+                reached |= {i for i in row if any(distance2(i, j) == 1 for j in reached)}
+            assert reached == set(row)
+
+        letters = [(a, b << M, a | (b << M)) for a, b in zip(x, z)]
+        histogram = Counter(a ^ b for p, q in combinations(letters, 2) for a in p for b in q)
+        assert len(set(histogram) - {0} - {a for site in letters for a in site}) == v["doubles"]
+        assert sum(comb(c, 2) for c in histogram.values()) == 6 * 122 + 3 * v["L4"]
+
+    selected = min(data, key=lambda v: (-v["doubles"], v["L4"]))
+    alternative = min(data, key=lambda v: (v["L4"], -v["doubles"]))
+    for name, item in [("selected", selected), ("alternative", alternative)]:
+        stored = read(f"data/{name}.json")
+        assert all(item[k] == stored[k] for k in ("x", "z", "indices"))
+    print("35 connected candidates, 34 ordered matrix pairs. Both choices reproduced.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
     double_bound = css_bounds()
     legal = legal_sets()
+    check_sample(legal)
     for name, expected in EXPECTED.items():
         data = read(f"data/{name}.json")
         checks, triples, spectrum = analyze_code(name, data, legal, double_bound)
