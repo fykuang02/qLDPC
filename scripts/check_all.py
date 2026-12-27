@@ -17,6 +17,7 @@ STUDIES = (
     ("css/28-18-3", "scripts/reproduce.py"),
     ("css/28-18-3", "layout/replay.py"),
     ("css/29-19-3", "scripts/check.py"),
+    ("css/30-20-3", "scripts/check.py"),
 )
 
 
