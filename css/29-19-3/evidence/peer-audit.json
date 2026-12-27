@@ -1,0 +1,40 @@
+{
+  "backend": "ris",
+  "candidate": "codes/29-19-3.json",
+  "decision": "credible: both claims held at matched depth -- the gain survives",
+  "exit_code": 0,
+  "pair_depth": 10,
+  "peers": [
+    "codes/29-19-2.json"
+  ],
+  "recorded": "2026-12-27",
+  "results": [
+    {
+      "claim": 3,
+      "entry": "codes/29-19-3.json",
+      "k": 19,
+      "n": 29,
+      "stem": "29-19-3",
+      "verdict": "holds",
+      "w": 15,
+      "weight": 3
+    },
+    {
+      "claim": 2,
+      "entry": "codes/29-19-2.json",
+      "k": 19,
+      "n": 29,
+      "stem": "29-19-2",
+      "verdict": "holds",
+      "w": 15,
+      "weight": 2
+    }
+  ],
+  "schema": "qldpc-peer-audit/1",
+  "seeds": [
+    51,
+    52
+  ],
+  "threads": 8,
+  "trials": 1000000
+}

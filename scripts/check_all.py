@@ -16,6 +16,7 @@ STUDIES = (
     ("css/27-17-3", "scripts/check.py"),
     ("css/28-18-3", "scripts/reproduce.py"),
     ("css/28-18-3", "layout/replay.py"),
+    ("css/29-19-3", "scripts/check.py"),
 )
 
 
@@ -127,6 +128,8 @@ def main():
                    for p in (ROOT / "css").glob(f"*/{folder}/*.json")
                    if "checks" in json.loads(p.read_bytes()))
     pairs = {verify_css(p) for p in paths}
+    # The four 29-qubit layouts use column lists and the bilayer track.
+    # Their dedicated study below checks all four, including the layer penalty.
     assert (len(paths), len(pairs)) == (14, 13)
     verify_receipt()
     verify_pr("css/28-18-3", 18373,
