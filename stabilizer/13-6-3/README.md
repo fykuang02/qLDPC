@@ -2,7 +2,7 @@
 
 [中文说明](README.zh-CN.md) · [Candidate](data/candidate.json) · [Seed](data/seed.json) · [Generators](data/generators.csv) · [Sites](data/sites.csv)
 
-**Local research candidate, not submitted.** The seven independent checks encode six logical qubits. A weight-three logical operator $X_3 Z_4 Z_{10}$ witnesses **d ≤ 3**. An independent local enumeration below proves **d = 3**. The archived witness-based reports are unchanged. The original draft files retain the QEC Challenge metadata field `origin` set to `submission`. It records how the drafts were assembled.
+**Submitted on 27 December 2026 in [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372).** The seven independent checks encode six logical qubits. A weight-three logical operator $X_3 Z_4 Z_{10}$ witnesses **d ≤ 3**. An independent local enumeration below proves **d = 3**. The archived witness-based reports are unchanged. The two original drafts are retained alongside the intermediate constructions and the separate competition file.
 
 | Variant | Maximum check weight | Recorded steps from seed | Evidence |
 | --- | --- | --- | --- |
@@ -10,6 +10,16 @@
 | Search sample w9 | 9 | 1 | [Short screen](data/transform9.json) |
 | Search sample w8 | 8 | 3 | [Short screen](data/transform8.json) |
 | Candidate w7 | 7 | 10 | [Transform](data/transform7.json) · [Local verifier report](evidence/verified-candidate.json) |
+
+## QEC Challenge submission
+
+The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e2659a1049b0fbdda73a11d1762982035e9a3173/codes/13-6-3.json) matches the [archived copy](evidence/submission.json). The ten-move construction has row weights 6, 6, 6, 6, 7, 7, 7, single-layer diameter 3.464105079 and a local geometric score of **0.115384154**. Only four of the 127 nonidentity stabilizers have weight at most six. They cannot generate a rank-seven group. Thus seven is the smallest possible maximum generator weight for this particular group.
+
+The matrices, ordered coordinates and witness agree with the earlier draft. The submission records 1,000,000 Pauli RIS trials at seed 13067. [Enumeration of 741 lighter errors and a separate HiGHS check](evidence/crosscheck.json) excluded every logical Pauli below weight three. See the [solver certificate](evidence/submission-cert.json), [research note](evidence/submission-note.md) and [official verification run](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589).
+
+![Weight and logical error counts across four constructions, with the seven submitted generators](figures/check-weights.png)
+
+With Matplotlib installed, run `python -B figures/plot.py` to [reproduce the figure](figures/plot.py).
 
 ## Exact local count
 

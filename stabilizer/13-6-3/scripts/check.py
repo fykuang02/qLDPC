@@ -184,6 +184,16 @@ def main():
     points = coordinates()
     for name in ("seed", "candidate"):
         check_document(name, cases[name], points)
+    original = read("data/candidate.json")
+    doc = read("evidence/submission.json")
+    assert doc["checks"] == original["checks"] and doc["locality"] == original["locality"]
+    assert doc["distance"]["P"]["witness"] == original["distance"]["P"]["witness"]
+    assert doc["distance"]["P"]["witness_provenance"]["survived_samples"] == 1_000_000
+    cert = read("evidence/submission-cert.json")
+    cross = read("evidence/crosscheck.json")
+    assert cert["d_exact"] and cert["sides"]["P"]["value"] == 3
+    assert cross["brute_force"]["paulis"] == 741 and not cross["brute_force"]["lighter_logicals"]
+    assert cross["milp"]["verdict"] == cross["verdict"] == "confirmed"
     receipt = read("evidence/dry-run-summary.json")
     assert receipt["stage"] == "dry-run" and receipt["dry_run"]
     assert receipt["entry"]["w"] == 7 and receipt["entry"]["slug"] == "13-6-3"

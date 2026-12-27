@@ -1,0 +1,25 @@
+{
+  "slug": "13-6-3",
+  "n": 13,
+  "k": 6,
+  "d": 3,
+  "brute_force": {
+    "checked": true,
+    "paulis": 741,
+    "secs": 0.0,
+    "lighter_logicals": 0
+  },
+  "milp": {
+    "verdict": "confirmed",
+    "tlim_per_solve": 120,
+    "secs": 1.0
+  },
+  "ris": {
+    "trials": 5000,
+    "lightest": 3,
+    "witness_valid": true,
+    "agrees": true,
+    "secs": 2.3
+  },
+  "verdict": "confirmed"
+}

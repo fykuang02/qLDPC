@@ -2,7 +2,7 @@
 
 [English](README.md) · [候选码](data/candidate.json) · [原生种子](data/seed.json) · [生成元](data/generators.csv) · [坐标](data/sites.csv)
 
-**本地研究候选，尚未投稿。** 7 个独立校验编码 6 个逻辑比特。重量三逻辑算符 $X_3 Z_4 Z_{10}$ 给出 **d ≤ 3**，下方独立的本地穷举进一步证明 **d = 3**。原始见证记录保持不变。两份 JSON 保留了 QEC Challenge 工具生成草稿时写入的 `origin` 字段，值为 `submission`，不代表已公开提交。
+**2026 年 12 月 27 日已提交 PR [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372)。** 7 个独立校验编码 6 个逻辑比特。重量三逻辑算符 $X_3 Z_4 Z_{10}$ 给出 **d ≤ 3**，下方独立的本地穷举进一步证明 **d = 3**。原始见证记录保持不变。下方列出两个原始草稿和两份中间构造，正式参赛文件另行保存。
 
 | 版本 | 最大校验重 | 从种子出发的变换步数 | 核验记录 |
 | --- | --- | --- | --- |
@@ -10,6 +10,16 @@
 | 搜索中间样本 w9 | 9 | 1 | [短筛选](data/transform9.json) |
 | 搜索中间样本 w8 | 8 | 3 | [短筛选](data/transform8.json) |
 | 研究候选 w7 | 7 | 10 | [变换记录](data/transform7.json) · [本地验证报告](evidence/verified-candidate.json) |
+
+## QEC Challenge 参赛记录
+
+[参赛文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/e2659a1049b0fbdda73a11d1762982035e9a3173/codes/13-6-3.json)与[归档副本](evidence/submission.json)一致。选用十步变换版，校验重量依次为 6、6、6、6、7、7、7，单层最大直径 3.464105079，本地几何分 **0.115384154**。所有 127 个非恒等稳定子中仅有 4 个重量不超过 6，无法张成秩为 7 的群。因而对这个固定稳定子群，最大校验重量 7 已最优。
+
+初筛保留的矩阵、坐标、物理比特顺序和见证均未改变。正式版以种子 13067 运行 1,000,000 次 Pauli RIS 搜索。独立的 [741 种轻错误穷举及 HiGHS 复核](evidence/crosscheck.json)排除了重量低于三的逻辑算符。参见[求解器级证书](evidence/submission-cert.json)、[研究说明](evidence/submission-note.md)和[官方验证流程](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589)。
+
+![四个构造的重量和逻辑算符计数，右侧是最终七行生成元](figures/check-weights.png)
+
+用 Matplotlib 执行 `python -B figures/plot.py` 可[重绘上图](figures/plot.py)。
 
 ## 本地精确计数
 
