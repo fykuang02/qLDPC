@@ -2,9 +2,11 @@
 
 [English](README.md) · [码库首页](../../README.zh-CN.md) · [构造与证明](note.md) · [选定版 JSON](data/candidate.json) · [其他矩阵](variants/README.md) · [布局复现](layout/README.md) · [竞赛提交文件](evidence/submission.json)
 
-**选定投稿版**为 Feng-Yuan Kuang（[@fykuang02](https://github.com/fykuang02)）的 [candidate](data/candidate.json)，对应搜索版本 `few`。这里记录的是研究和选稿结果，未宣称已获榜单收录。JSON 中的码距按见证上界记录，数学论证见[研究说明](note.md)。
+**2026 年 12 月 27 日通过 PR [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) 正式提交。** Feng-Yuan Kuang（[@fykuang02](https://github.com/fykuang02)）选用了有 230 个重量三逻辑 Pauli 的[候选版](data/candidate.json)，本地几何分为 **0.104656390**。审核状态请查阅 PR。JSON 中的码距按见证上界记录，数学论证见[研究说明](note.md)。
 
 [本地 MILP 和 SAT 复核](evidence/local-solvers.json)均给出两个方向的精确码距为 3。
+
+[参赛文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/codes/27-17-3.json)与[归档副本](evidence/submission.json)逐字节一致。相较于本地研究版，官方工具更新了名称和来源字段，省去了可由坐标复算的半径字段。校验矩阵、有序坐标和码距见证均保持一致。另见[求解器证书](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/certs/27-17-3.json)与[研究说明](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/notes/27-17-3.md)。
 
 ## 三版取舍
 

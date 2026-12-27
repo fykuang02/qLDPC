@@ -2,9 +2,11 @@
 
 [中文](README.zh-CN.md) · [Collection](../../README.md) · [Construction and proof](note.md) · [Selected JSON](data/candidate.json) · [Additional matrices](variants/README.md) · [Layout replay](layout/README.md) · [Challenge JSON](evidence/submission.json)
 
-**Selected for submission** — [candidate](data/candidate.json), the `few` variant by Feng-Yuan Kuang ([@fykuang02](https://github.com/fykuang02)). This research package makes no claim of leaderboard acceptance. The JSON records witness-based upper bounds. The mathematical argument is in the [note](note.md).
+**Submitted in [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) on 27 December 2026.** Feng-Yuan Kuang ([@fykuang02](https://github.com/fykuang02)) selected the [candidate](data/candidate.json) with 230 weight-three logical Paulis. Its locally computed score is **0.104656390**. Follow the PR for the review outcome. The JSON records witness-based upper bounds. The mathematical argument is in the [note](note.md).
 
 [Local distance checks by MILP and SAT](evidence/local-solvers.json) give exact distance three on both sides.
+
+The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/codes/27-17-3.json) and [archived copy](evidence/submission.json) have the same contents. Compared with the research input the challenge CLI updated the name and provenance and omitted the redundant interaction radius. The check matrices, ordered coordinates and distance witnesses agree. See the [solver certificate](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/certs/27-17-3.json) and [research note](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/notes/27-17-3.md).
 
 ## Three designs
 

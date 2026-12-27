@@ -1,7 +1,7 @@
 """Replay all four 13-qubit constructions with the standard library.
 
 The released JSON documents and transform records are inputs. This script
-checks the recorded witnesses only. It does not search for a lighter operator.
+checks the original witnesses and independently enumerates weights one to three.
 """
 
 import argparse
@@ -9,7 +9,7 @@ import csv
 import hashlib
 import io
 import json
-from itertools import combinations
+from itertools import combinations, product
 from math import dist, sqrt
 from pathlib import Path
 
@@ -108,6 +108,30 @@ def check_witness(rows, recorded):
     assert all(commute(word, g) for g in rows)
 
 
+def enumerate_logicals(rows):
+    """Count physical Paulis modulo phase, then quotient by stabilizers."""
+    group = {combine(rows, mask) for mask in range(128)}
+    assert len(group) == 128 and all(commute(a, b) for a, b in combinations(rows, 2))
+    stabilizer_min = min(weight(g) for g in group if any(g))
+    counts, classes = [], set()
+    for w, expected in enumerate((39, 702, 7722), start=1):
+        tested = logical = 0
+        for sites in combinations(range(N), w):
+            for labels in product((1, 2, 3), repeat=w):
+                tested += 1
+                word = [0] * N
+                for i, p in zip(sites, labels):
+                    word[i] = p
+                if tuple(word) in group or not all(commute(word, g) for g in rows):
+                    continue
+                logical += 1
+                classes.add(min(tuple(a ^ b for a, b in zip(word, g)) for g in group))
+        assert tested == expected
+        counts.append(logical)
+    assert counts[:2] == [0, 0] and counts[2] > 0
+    return stabilizer_min, counts[2], len(classes)
+
+
 def check_document(name, rows, coords):
     raw = (ROOT / "data" / f"{name}.json").read_bytes()
     assert hashlib.sha256(raw).hexdigest() == DIGEST[name]
@@ -154,6 +178,9 @@ def main():
     )
     args = parser.parse_args()
     cases = {"seed": seed(), "w9": replay(9), "w8": replay(8), "candidate": replay(7)}
+    # Minimum stabilizer weight, physical logical triples, represented cosets.
+    expected = {"seed": (4, 122, 100), "w9": (4, 102, 94),
+                "w8": (5, 78, 77), "candidate": (6, 78, 77)}
     points = coordinates()
     for name in ("seed", "candidate"):
         check_document(name, cases[name], points)
@@ -162,6 +189,9 @@ def main():
     assert receipt["entry"]["w"] == 7 and receipt["entry"]["slug"] == "13-6-3"
     checks = [["variant", "row", "pauli_q0_to_q12", "weight", "x_mask", "z_mask"]]
     for label, generators in cases.items():
+        stats = enumerate_logicals(generators)
+        assert stats == expected[label]
+        print(f"{label}  d=3  min stabilizer={stats[0]}  L3={stats[1]}  classes={stats[2]}")
         for h, row in enumerate(generators):
             pauli = "".join(SYMBOLS[p] for p in row)
             x, z = (sum(1 << q for q, p in enumerate(row) if p & b) for b in (1, 2))
@@ -173,7 +203,7 @@ def main():
         [["q", "x", "y"]] + [[q, *xy] for q, xy in enumerate(points)],
         args.write,
     )
-    print("Replay passed. The recorded logical operators witness d <= 3.")
+    print("Replay passed. Exhaustive local counts give d = 3 for all four codes.")
 
 
 if __name__ == "__main__":
