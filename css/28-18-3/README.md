@@ -1,15 +1,26 @@
 # A single-layer [[28,18,3]] CSS code
 
-[中文说明](README.zh-CN.md) · [Candidate](data/candidate.json) · [Local solver results](evidence/local-solvers.json)
+[中文说明](README.zh-CN.md) · [Collection](../../README.md) · [Submission](evidence/submission.json) · [Certificate](evidence/submission-cert.json) · [Research note](evidence/submission-note.md) · [Replay](layout/README.md)
 
-**Research candidate.** This construction encodes 18 logical qubits in 28 physical qubits. It has five X checks and five Z checks, all of weight 13 or 14. The results below come from local runs of the [QEC Challenge verifier](https://github.com/unitaryfoundation/qldpc-challenge/tree/164bfdc34b52369a069cc61ae16f5d6aa8376ba4).
+**Submitted in [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) on 27 December 2026.** The code encodes 18 logical qubits in 28 physical qubits. Both placements use the same ordered matrices and distance witnesses. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json) and archived copy agree byte-for-byte. See the [verification run](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155).
 
-| Quantity | Value |
-|---|---:|
-| Exact distances from both local solvers | $d_X=d_Z=3$ |
-| Largest check diameter | 3.989639576279 |
-| Minimum site spacing | 1.000001999999 |
-| Geometric efficiency $4kd^2/(nr^4)$ | 0.091344482817 |
+| Local calculation | [Initial layout](data/candidate.json) | [Submitted layout](evidence/submission.json) |
+|---|---:|---:|
+| Exact distance on both sides | 3 | 3 |
+| Maximum check diameter | 3.989639576279 | 3.989632793910 |
+| Minimum site spacing | 1.000002000 | 1.000000300 |
+| Geometric efficiency | 0.091344482817 | 0.091345103961 |
+| Nearest-neighbor pairs | 34 | 46 |
+| Total spanning-tree routing estimate | 19 | **0** |
+| Maximum per check | 4 | **0** |
+
+![The two placements and the nearest-neighbor connectivity of check X4](figures/layout-comparison.png)
+
+Six sites moved to intersections of equal-radius circles. Reassigning the physical qubits made every check support connected at nearest-neighbor spacing. The spanning-tree estimate is a lower bound. Circuit cost still needs a separate evaluation. The geometric score rose by about 0.00068% from a smaller spacing allowance. Global packing optimality remains open.
+
+**Keep the submitted precision.** Rounding to each of six through twelve decimal places satisfies the geometric constraints. The routing estimate stays at zero with nine through twelve places and rises to 121 at six. See the [precision study](layout/README.md). With Matplotlib installed, run `python -B figures/plot.py` to [redraw the comparison](figures/plot.py).
+
+The submission records 1,000,000 witness trials per side, with seeds 281803 and 281804. HiGHS and [CryptoMiniSat](evidence/sat.json) independently excluded lighter logicals. Each side has weights 13, 13, 13, 14, 14. The [note](evidence/submission-note.md) proves that maximum check weight 14 is necessary for any binary CSS code with at most 28 physical qubits, at least 18 logical qubits and distance at least three, allowing degeneracy.
 
 ## Construction
 
@@ -21,14 +32,15 @@ $$Q(16)+Q(24)+Q(8)+Q(7)=Q(15)+Q(23)+Q(31).$$
 
 Thus the checks commute. Both matrices contain all five unit columns, giving rank five each. Their distinct nonzero columns exclude undetected errors of weight one or two. The candidate records weight-three logical supports on qubits (0, 21, 22) for X and (3, 7, 11) for Z.
 
-## Reproduce the results
+## Replay the original layout and verify the submission
 
-The [input layout](data/labels.csv) and [final layout](data/coordinates.csv) each have one coordinate pair per qubit in column order. SLSQP minimized the largest squared check diameter with unit minimum spacing. We then scaled to a minimum spacing of 1.000002 and rounded to twelve decimal places. Even after rounding coordinates to six decimal places the minimum spacing is 1.00000138 and the diameter is 3.98963993. Global packing optimality remains open.
+The [input layout](data/labels.csv) and [original refined layout](data/coordinates.csv) each have one coordinate pair per qubit in column order. SLSQP minimized the largest squared check diameter with unit minimum spacing. We then scaled to a minimum spacing of 1.000002 and rounded to twelve decimal places. Even after rounding coordinates to six decimal places the minimum spacing is 1.00000138 and the diameter is 3.98963993. Global packing optimality remains open.
 
-Run the first command here with Python 3.10 or later to reconstruct the check matrices and compare the data. The second replays the final layout refinement and both solver checks. Use the Python environment of the pinned challenge checkout with its research dependencies and replace the example path with that checkout.
+Run the first command here with Python 3.10 or later to reconstruct the check matrices and compare the data. The second checks the submitted layout. The third repeats the initial SLSQP refinement, then reruns both solvers on the submitted file. Use the Python environment of the [challenge checkout](https://github.com/unitaryfoundation/qldpc-challenge/tree/0ca43ef02667d2c2b3642d8f4990c5445e5c8a29) with its research dependencies and replace the example path with that checkout.
 
 ```sh
 python scripts/reproduce.py
+python -B layout/replay.py
 python scripts/reproduce.py --layout --challenge /path/to/qldpc-challenge
 ```
 

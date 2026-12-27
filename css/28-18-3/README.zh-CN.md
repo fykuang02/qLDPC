@@ -1,15 +1,26 @@
 # 单层 [[28,18,3]] CSS 码
 
-[English](README.md) · [候选码数据](data/candidate.json) · [本地求解器记录](evidence/local-solvers.json)
+[English](README.md) · [集中仓库](../../README.zh-CN.md) · [参赛码](evidence/submission.json) · [校验证书](evidence/submission-cert.json) · [投稿说明](evidence/submission-note.md) · [重放优化](layout/README.md)
 
-**研究版候选码。** 28 个物理比特编码 18 个逻辑比特。X、Z 各有五条校验，每条重量为 13 或 14。以下结果来自本地运行的 [QEC Challenge 验证器](https://github.com/unitaryfoundation/qldpc-challenge/tree/164bfdc34b52369a069cc61ae16f5d6aa8376ba4)。
+**2026 年 12 月 27 日通过 PR [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) 正式提交。** 使用 28 个物理比特编码 18 个逻辑比特。两种布局使用完全相同的校验矩阵、比特编号和码距见证。[官方提交文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2aa4e19c22d4d31730c889a7488aa0229d9882b7/codes/28-18-3.json)与归档副本逐字节一致。审核进度见[验证流程](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155)。
 
-| 指标 | 数值 |
-|---|---:|
-| 两种本地求解器确认的精确码距 | $d_X=d_Z=3$ |
-| 最大校验直径 | 3.989639576279 |
-| 最小点间距 | 1.000001999999 |
-| 几何效率 $4kd^2/(nr^4)$ | 0.091344482817 |
+| 本地复算 | [原布局](data/candidate.json) | [参赛布局](evidence/submission.json) |
+|---|---:|---:|
+| 两侧精确码距 | 3 | 3 |
+| 最大校验直径 | 3.989639576279 | 3.989632793910 |
+| 最小点间距 | 1.000002000 | 1.000000300 |
+| 几何分 | 0.091344482817 | 0.091345103961 |
+| 最近邻点对数 | 34 | 46 |
+| 最小生成树路由估计总和 | 19 | **0** |
+| 单条校验的最大路由估计 | 4 | **0** |
+
+![新旧布局及 X4 校验最近邻连通性对比](figures/layout-comparison.png)
+
+六个点移至等半径圆的交点后，我们重新分配了物理比特的位置。10 条校验在各自支撑内全部实现最近邻连通。最小生成树给出的 SWAP 数量下界降至零，实际综合征提取电路的代价仍需单独验证。几何分提高约 0.00068%，这部分来自缩小点间距余量。没有全局几何最优性证明。
+
+**请保留完整坐标精度。** 参赛文件保留十二位小数。逐档舍入到六至十二位，全部满足最小间距与直径限制。九至十二位时路由估计为零，六位时升至 121。详见[精度实验](layout/README.md)。使用 Matplotlib 运行 `python -B figures/plot.py` 可[重绘对照图](figures/plot.py)。
+
+正式版采用种子 281803 和 281804 各做 1,000,000 次见证搜索。HiGHS 和 [CryptoMiniSat](evidence/sat.json) 分别排除了两侧重量小于三的逻辑错误。每侧五行校验重量依次为 13、13、13、14、14。[研究说明](evidence/submission-note.md)证明对物理比特数至多 28、逻辑比特数至少 18、码距至少 3 的二元 CSS 码，最大校验重量至少为 14，允许简并。
 
 ## 构造与证明
 
@@ -21,14 +32,15 @@ $$Q(16)+Q(24)+Q(8)+Q(7)=Q(15)+Q(23)+Q(31).$$
 
 因此两侧校验对易。每侧均包含五个单位列，秩均为五。列非零且各不相同，因而重量一、二的非平凡错误都可被检测。候选文件给出了重量三的 X 逻辑算符支撑 (0, 21, 22) 和 Z 逻辑算符支撑 (3, 7, 11)。
 
-## 复现
+## 重放原布局与核对参赛版
 
-[精修前坐标](data/labels.csv)与[最终坐标](data/coordinates.csv)按列顺序排列，每行一对。先以点间距至少为 1 作约束，用 SLSQP 最小化最大校验直径的平方，再将最小间距放大到 1.000002，坐标保留十二位小数。舍入到六位小数后的最小间距为 1.00000138，最大校验直径为 3.98963993。尚未证明该布局全局最优。
+[精修前坐标](data/labels.csv)与[原版精修坐标](data/coordinates.csv)按列顺序排列，每行一对。先以点间距至少为 1 作约束，用 SLSQP 最小化最大校验直径的平方，再将最小间距放大到 1.000002，坐标保留十二位小数。舍入到六位小数后的最小间距为 1.00000138，最大校验直径为 3.98963993。尚未证明该布局全局最优。
 
-在本目录用 Python 3.10 或更新版本执行第一条命令，可重建校验矩阵并核对数据文件。第二条命令重做最后一步坐标优化及两项精确码距检验。请使用上述固定版本的挑战仓库及其包含研究依赖的 Python 环境，将示例路径替换为该仓库的位置。
+在本目录用 Python 3.10 或更新版本执行第一条命令，可重建校验矩阵并核对数据文件。第二条命令核对参赛布局，第三条命令重做原版的坐标精修，并对参赛文件重跑两套精确码距检验。请使用[固定版本的挑战仓库](https://github.com/unitaryfoundation/qldpc-challenge/tree/0ca43ef02667d2c2b3642d8f4990c5445e5c8a29)及其包含研究依赖的 Python 环境，将示例路径替换为该仓库的位置。
 
 ```sh
 python scripts/reproduce.py
+python -B layout/replay.py
 python scripts/reproduce.py --layout --challenge /path/to/qldpc-challenge
 ```
 

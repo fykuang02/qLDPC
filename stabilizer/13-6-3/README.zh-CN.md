@@ -17,6 +17,8 @@
 
 初筛保留的矩阵、坐标、物理比特顺序和见证均未改变。正式版以种子 13067 运行 1,000,000 次 Pauli RIS 搜索。独立的 [741 种轻错误穷举及 HiGHS 复核](evidence/crosscheck.json)排除了重量低于三的逻辑算符。参见[求解器级证书](evidence/submission-cert.json)、[研究说明](evidence/submission-note.md)和[官方验证流程](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589)。
 
+**官方验证已通过。** [官方回执](evidence/official-receipt.json)记录了 3,984,000 次快速搜索，未找到更轻的逻辑错误。指纹与 WL 签名均无重复，判定推进单层二维、校验重量至多 8 的稳定子码前沿。
+
 ![四个构造的重量和逻辑算符计数，右侧是最终七行生成元](figures/check-weights.png)
 
 用 Matplotlib 执行 `python -B figures/plot.py` 可[重绘上图](figures/plot.py)。

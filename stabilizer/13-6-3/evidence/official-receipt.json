@@ -1,0 +1,124 @@
+{
+  "receipt_version": "1",
+  "submission": {
+    "path": "codes/13-6-3.json",
+    "sha256": "cc9b464a251ba6db8ce87b1446c21c8bb13a33be2e282bcabeac673bf40b84ef",
+    "pull_request": 18372,
+    "pr_author": "fykuang02",
+    "base_sha": "0ca43ef02667d2c2b3642d8f4990c5445e5c8a29",
+    "head_sha": "e2659a1049b0fbdda73a11d1762982035e9a3173"
+  },
+  "trusted_validation": {
+    "verifier_commit": "0ca43ef02667d2c2b3642d8f4990c5445e5c8a29",
+    "validator_source_sha256": "ee43ae99ef58000f5ef11e05c2753f74e33416947f661c58a2126ea1c6fe6a52",
+    "validator_seed": 619789052,
+    "structural_result": "passed",
+    "distance_gate": {
+      "refuted": false,
+      "seed": 619789052,
+      "seeds": [
+        619789052
+      ],
+      "trials": 26560,
+      "budget_seconds": 120.0,
+      "deep": true,
+      "fast_trials": 3984000,
+      "fast_target": 3984000,
+      "fast_seconds": 5400.0,
+      "fast_alone": false,
+      "structural_trials": 0,
+      "fold_partitions": 12,
+      "fold_trials": 50000,
+      "pure_type": {
+        "dims": {
+          "X": 6,
+          "Y": 6,
+          "Z": 6
+        },
+        "enumerated": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "sampled": [],
+        "note": "pure-X/Y/Z operators enumerated; mixed Paulis are not covered by this, so it is not a lower bound on d"
+      },
+      "stabilizer_words": 0,
+      "sisyphus": {
+        "sides": [],
+        "seconds_per_side": 0.0,
+        "search_seconds": 0.0,
+        "steps": 0,
+        "version": null,
+        "rejected": 0,
+        "failed": null
+      },
+      "ris_replaced": false,
+      "sisyphus_second": {
+        "sides": [],
+        "failed": null
+      },
+      "short_circuited_by": null,
+      "methods": [
+        "orbit-fold",
+        "RIS#0",
+        "RIS-fast"
+      ],
+      "diff_class": "new",
+      "diff_reason": "no base counterpart"
+    }
+  },
+  "computed": {
+    "n": 13,
+    "k": 6,
+    "d": 3,
+    "family": "other",
+    "weight_class": "weight-8",
+    "locality_class": "local-2d-single",
+    "fingerprint": "661c573bde0462f5",
+    "signature": "f183530152ff9242"
+  },
+  "deduplication": {
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null
+  },
+  "frontier": {
+    "board_advancing": true,
+    "cell": [
+      "weight-8",
+      "local-2d-single"
+    ],
+    "dominated_by": []
+  },
+  "provenance": {
+    "authors": {
+      "value": [
+        "@fykuang02"
+      ],
+      "status": "self_reported"
+    },
+    "contributors": {
+      "value": [],
+      "status": "self_reported"
+    },
+    "model": {
+      "value": "GPT-6",
+      "status": "self_reported"
+    },
+    "harness": {
+      "value": "Codex",
+      "status": "self_reported"
+    },
+    "novelty": {
+      "value": null,
+      "status": "self_reported"
+    }
+  },
+  "routing": {
+    "status": "eligible_under_current_checks",
+    "reasons": [
+      "advances the weight-8 x local-2d-single stabilizer board",
+      "literature novelty UNVERIFIED"
+    ]
+  }
+}

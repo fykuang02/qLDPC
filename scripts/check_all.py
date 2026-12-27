@@ -15,6 +15,7 @@ STUDIES = (
     ("css/26-16-3", "runs/compare.py"),
     ("css/27-17-3", "scripts/check.py"),
     ("css/28-18-3", "scripts/reproduce.py"),
+    ("css/28-18-3", "layout/replay.py"),
 )
 
 
@@ -99,6 +100,26 @@ def verify_receipt():
     print("PR #18371 receipt and submission hashes match the archived inputs.")
 
 
+def verify_pr(folder, pr, sha, digest):
+    evidence = ROOT / folder / "evidence"
+    raw = (evidence / "official-receipt.json").read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == digest
+    receipt = json.loads(raw)
+    file = (evidence / "submission.json").read_bytes()
+    doc = json.loads(file)
+    sub = receipt["submission"]
+    assert sub["head_sha"] == sha and sub["pull_request"] == pr
+    assert sub["pr_author"] == "fykuang02"
+    assert sub["sha256"] == hashlib.sha256(file).hexdigest()
+    assert [receipt["computed"][key] for key in ("n", "k", "d")] == [
+        doc["n"], doc["k"], doc["distance"]["d"]]
+    run = receipt["trusted_validation"]
+    assert run["structural_result"] == "passed" and run["distance_gate"]["refuted"] is False
+    assert receipt["frontier"]["board_advancing"] is True
+    assert receipt["deduplication"]["exact_duplicate_of"] is None
+    print(f"PR #{pr} receipt and submission hashes match.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -108,6 +129,9 @@ def main():
     pairs = {verify_css(p) for p in paths}
     assert (len(paths), len(pairs)) == (14, 13)
     verify_receipt()
+    verify_pr("stabilizer/13-6-3", 18372,
+              "e2659a1049b0fbdda73a11d1762982035e9a3173",
+              "71e29610716bac592a208b40d7990ccd7269a9ea155d8d10bc41f7a6d280cafc")
     for folder, command in STUDIES:
         print(f"\n{folder} / {command}", flush=True)
         subprocess.run([sys.executable, "-B", command], cwd=ROOT / folder, check=True)

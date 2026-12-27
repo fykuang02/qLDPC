@@ -116,4 +116,6 @@ if __name__ == "__main__":
     if args.layout:
         layout(candidate)
     if args.challenge:
-        official(candidate, args.challenge)
+        submitted = json.loads((ROOT / "evidence/submission.json").read_bytes())
+        assert submitted["checks"] == candidate["checks"]
+        official(submitted, args.challenge)

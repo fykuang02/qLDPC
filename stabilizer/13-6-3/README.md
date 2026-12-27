@@ -17,6 +17,8 @@ The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e
 
 The matrices, ordered coordinates and witness agree with the earlier draft. The submission records 1,000,000 Pauli RIS trials at seed 13067. [Enumeration of 741 lighter errors and a separate HiGHS check](evidence/crosscheck.json) excluded every logical Pauli below weight three. See the [solver certificate](evidence/submission-cert.json), [research note](evidence/submission-note.md) and [official verification run](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589).
 
+**Official verification passed.** The [receipt](evidence/official-receipt.json) records 3,984,000 fast trials with no refutation, no fingerprint or WL match and an advance on the single-layer stabilizer board at weight at most eight.
+
 ![Weight and logical error counts across four constructions, with the seven submitted generators](figures/check-weights.png)
 
 With Matplotlib installed, run `python -B figures/plot.py` to [reproduce the figure](figures/plot.py).
