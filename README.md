@@ -12,7 +12,7 @@ Follow a length to find the matrices, coordinates, evidence and reproduction ins
 
 | Study | Maximum check weight | Weight-three logical Paulis | QEC Challenge record |
 |---|---:|---|---|
-| [20 physical, 10 logical](css/20-10-3/README.md) | 8 | **80** in all three designs | local g = 0.106508820 |
+| [20 physical, 10 logical](css/20-10-3/README.md) | 8 | **80** in all three designs | [#18452](https://github.com/unitaryfoundation/qldpc-challenge/pull/18452) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52164396355) · local g = 0.106508820 |
 | [21 physical, 11 logical](css/21-11-3/README.md) | 9 | **88** in all three designs | [#18442](https://github.com/unitaryfoundation/qldpc-challenge/pull/18442) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52157086618) · local g = 0.111580669 |
 | [22 physical, 12 logical](css/22-12-3/README.md) | 10 | **100** in all three designs | [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52149490159) · local g = 0.116191440 |
 | [23 physical, 13 logical](css/23-13-3/README.md) | 10 | **122** in all three designs | [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52134927428) · local g = 0.120401275 |
