@@ -4,7 +4,7 @@
 
 Swapping the Z columns of qubits on different layers of one planar site preserves the set of Z checks incident on that site. Choosing swaps that preserve commutation lets us reduce the number of weight-three logical errors at fixed geometry. This code encodes 19 logical qubits on 29 physical qubits at 15 planar sites and has exact distance three.
 
-**Competition record**  The locally computed score is **0.085781876** in the bilayer cell for maximum check weight of nine or more.
+**Competition record**  Submitted in PR [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/451a78466dc99c4b63e214347de0242be674a53f/codes/29-19-3.json) matches this archive. The locally computed score is **0.085781876** in the bilayer cell for maximum check weight of nine or more.
 
 ![Bilayer sites and support matrices for the X and Z checks](figures/layout.png)
 

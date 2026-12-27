@@ -16,7 +16,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 | [26 → 16](css/26-16-3/README.zh-CN.md) | 12 | 上榜版 203，备选版 **180** | [官网 g = 0.109](https://qecchallenge.com/codes/26-16-3.html) · [#17197](https://github.com/unitaryfoundation/qldpc-challenge/pull/17197) |
 | [27 → 17](css/27-17-3/README.zh-CN.md) | 13 | 选定版 230，紧凑版 235，初始版 225 | [#18371](https://github.com/unitaryfoundation/qldpc-challenge/pull/18371) · [官网 g = 0.105](https://qecchallenge.com/codes/27-17-3.html) |
 | [28 → 18](css/28-18-3/README.zh-CN.md) | 14 | 270 | [#18373](https://github.com/unitaryfoundation/qldpc-challenge/pull/18373) · [官网 g = 0.0913](https://qecchallenge.com/codes/28-18-3.html) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52070279155) |
-| [29 → 19](css/29-19-3/README.zh-CN.md) | 15 | 初版 330，双层选定版 **258** | 本地 g = 0.085781876 |
+| [29 → 19](css/29-19-3/README.zh-CN.md) | 15 | 初版 330，双层选定版 **258** | [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407) · 本地 g = 0.085781876 |
 | [13 → 6](stabilizer/13-6-3/README.zh-CN.md) | 10 → 7 | 种子 122，上榜版 78，分属 77 个逻辑类 | [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372) · [官网 g = 0.115](https://qecchallenge.com/codes/13-6-3.html) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589) |
 
 ## 哪些指标已经达到最优？
