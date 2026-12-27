@@ -31,6 +31,9 @@ def main():
     new = compare(read("data/selected.json"))
     record = read("evidence/permutation-audit.json")
 
+    receipt = read("evidence/official-receipt.json")
+    assert receipt["deduplication"]["wl_equivalent_of"] == "22-12-3.json"
+    assert receipt["deduplication"]["exact_duplicate_of"] is None
     assert record["against"] == "22-12-3" and record["verdict"] == "inequivalent"
     assert record["second_blob"] == "823fdaffe3413da610bb9ff0a906c88f805de707"
     assert old[:2] == (0, (52, 52, 4))
