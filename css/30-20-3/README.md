@@ -4,7 +4,9 @@
 
 Thirty physical qubits occupy 15 planar sites, with one qubit in each layer per site. Ten independent checks encode 20 logical qubits at exact distance three. This gains one logical qubit over the [29-qubit design](../29-19-3/README.md) at unchanged site count and maximum check weight.
 
-**Competition record**  The local geometric score is **0.083750236** in the bilayer cell.
+**Competition record**  Submitted in PR [#18412](https://github.com/unitaryfoundation/qldpc-challenge/pull/18412). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/6925b91c60978f4e1bc21d4aefb26fbb462921e1/codes/30-20-3.json) matches this archive. The local geometric score is **0.083750236** in the bilayer cell.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52128003954).** The [receipt](evidence/official-receipt.json) records 4,290,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the bilayer frontier for check weights of nine or more.
 
 ![Bilayer sites and check matrices with the first X and Z checks highlighted](figures/layout.png)
 
