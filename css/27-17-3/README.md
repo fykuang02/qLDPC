@@ -8,6 +8,10 @@
 
 The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/codes/27-17-3.json) and [archived copy](evidence/submission.json) have the same contents. Compared with the research input the challenge CLI updated the name and provenance and omitted the redundant interaction radius. The check matrices, ordered coordinates and distance witnesses agree. See the [solver certificate](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/certs/27-17-3.json) and [research note](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/notes/27-17-3.md).
 
+![Single-layer layout and check supports for 27 sites. Five colors identify the exchanged column pairs.](figures/layout-matrices.png)
+
+The solid segment connects the closest sites. The dashed segment spans the largest check diameter. For example, columns 4 and 23 exchange labels 21 and 7. With Matplotlib installed, run `python -B figures/plot.py` here to [regenerate the figure](figures/plot.py).
+
 ## Three designs
 
 Each design uses five X and five Z checks. All have at most 13 sites per check. The comparison uses the exact site order of each JSON and one deterministic decoder.

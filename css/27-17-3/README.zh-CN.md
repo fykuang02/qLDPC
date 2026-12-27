@@ -8,6 +8,10 @@
 
 [参赛文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/codes/27-17-3.json)与[归档副本](evidence/submission.json)逐字节一致。相较于本地研究版，官方工具更新了名称和来源字段，省去了可由坐标复算的半径字段。校验矩阵、有序坐标和码距见证均保持一致。另见[求解器证书](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/certs/27-17-3.json)与[研究说明](https://github.com/unitaryfoundation/qldpc-challenge/blob/a74af9d113ca7aa6806aaf2c7636cfb127cae7e7/notes/27-17-3.md)。
 
+![27 个物理比特的位置及两组校验矩阵。五种颜色表示五组列交换。](figures/layout-matrices.png)
+
+左图圆内为物理比特编号，实线连接最近的一对比特，虚线给出同一校验中的最大距离。右图大点表示矩阵元素 1，列标签按第 0 行为最低位换算成十进制数。例如第 4 和 23 列交换了标签 21 和 7。在本目录安装好 Matplotlib 后，运行 `python -B figures/plot.py` 即可[重画此图](figures/plot.py)。
+
 ## 三版取舍
 
 三版各有 5 行 X 校验和 5 行 Z 校验，最大校验重均为 13。以下计算保留各自 JSON 的物理比特顺序，采用相同的确定性解码规则。
