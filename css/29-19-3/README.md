@@ -6,6 +6,8 @@ Swapping the Z columns of qubits on different layers of one planar site preserve
 
 **Competition record**  Submitted in PR [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/451a78466dc99c4b63e214347de0242be674a53f/codes/29-19-3.json) matches this archive. The locally computed score is **0.085781876** in the bilayer cell for maximum check weight of nine or more.
 
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52123050917).** The [receipt](evidence/official-receipt.json) records 4,272,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the bilayer frontier for check weights of nine or more.
+
 ![Bilayer sites and support matrices for the X and Z checks](figures/layout.png)
 
 ## Comparing the designs
