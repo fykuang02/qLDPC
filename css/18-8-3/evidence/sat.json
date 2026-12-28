@@ -1,0 +1,26 @@
+{
+ "name": "[[18,8,3]] single-layer CSS code with disjoint triples",
+ "d": 3,
+ "solver": "CryptoMiniSat 5.14 SAT",
+ "encoding": "selector",
+ "sides": {
+  "X": {
+   "value": 3,
+   "exact": true,
+   "status": "UNSAT",
+   "secs": 0.0,
+   "note": "no logical < 3 exists"
+  },
+  "Z": {
+   "value": 3,
+   "exact": true,
+   "status": "UNSAT",
+   "secs": 0.0,
+   "note": "no logical < 3 exists"
+  }
+ },
+ "tlim_per_solve": 120,
+ "logical_classes": 8,
+ "symmetry": false,
+ "d_exact": true
+}

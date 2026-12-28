@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · 求解者
 
-**竞赛记录**　已通过 PR [#18568](https://github.com/unitaryfoundation/qldpc-challenge/pull/18568) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2d879f8513a6e11a5108cb6013c9cea5179243e5/codes/19-9-3-d.json)与本仓库归档一致。单层分区的本地几何分为 **0.118420991**。
+**竞赛记录**　PR [#18568](https://github.com/unitaryfoundation/qldpc-challenge/pull/18568) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/19-9-3-d.html)显示 **g = 0.118**，r = 3.4641。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/e9897031c8e7cb76ea85368ba5ca40d1bd410331/codes/19-9-3-d.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2d879f8513a6e11a5108cb6013c9cea5179243e5/codes/19-9-3-d.json)与本仓库归档一致。单层分区的本地几何分为 **0.118420991**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52257607739)。** [验证回执](evidence/official-receipt.json)记录了 4,092,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量 8 分区的前沿。
 

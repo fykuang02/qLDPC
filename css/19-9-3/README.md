@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Submitted in PR [#18568](https://github.com/unitaryfoundation/qldpc-challenge/pull/18568). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/2d879f8513a6e11a5108cb6013c9cea5179243e5/codes/19-9-3-d.json) matches this archive. The local single-layer geometric score is **0.118420991**.
+**Competition record**  PR [#18568](https://github.com/unitaryfoundation/qldpc-challenge/pull/18568) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/19-9-3-d.html) shows **g = 0.118** and r = 3.4641. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e9897031c8e7cb76ea85368ba5ca40d1bd410331/codes/19-9-3-d.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/2d879f8513a6e11a5108cb6013c9cea5179243e5/codes/19-9-3-d.json) match this archive. The local single-layer geometric score is **0.118420991**.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52257607739).** The [receipt](evidence/official-receipt.json) records 4,092,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weight eight.
 
