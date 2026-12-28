@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Submitted in PR [#18593](https://github.com/unitaryfoundation/qldpc-challenge/pull/18593). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/4ab2e955574561ccfd9ec7a9482d1651b84ed7b8/codes/17-7-3.json) matches this archive. The local single-layer geometric score is **0.183006524**.
+**Competition record**  PR [#18593](https://github.com/unitaryfoundation/qldpc-challenge/pull/18593) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/17-7-3.html) shows **g = 0.183** and r = 3.0. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/b8efcab5e9337b3dfc8c91b7152a05219c3dfbc4/codes/17-7-3.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/4ab2e955574561ccfd9ec7a9482d1651b84ed7b8/codes/17-7-3.json) match this archive. The local single-layer geometric score is **0.183006524**.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52283549448).** The [receipt](evidence/official-receipt.json) records 4,056,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weight at most eight. Its actual maximum check weight is seven.
 
