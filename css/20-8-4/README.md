@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The local single-layer geometric score is **0.151479211**.
+**Competition record**  PR [#18604](https://github.com/unitaryfoundation/qldpc-challenge/pull/18604) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/20-8-4-c.html) shows **g = 0.151** and r = 3.6056. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/f7e24726b77b5443f3eb35654bc438c8c2eec6e9/codes/20-8-4-c.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/e69584196b811ae35c89bd5a1cfd66fc56b267b9/codes/20-8-4-c.json) match this archive. The local single-layer geometric score is **0.151479211**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52289928988).** The [receipt](evidence/official-receipt.json) records 4,110,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weight at most eight.
 
 This code stores eight logical qubits in 20 physical qubits at distance four. All six X and six Z checks have weight eight. Compared with the [earlier single-layer CSS entry by @EthanFeld](https://github.com/unitaryfoundation/qldpc-challenge/blob/b8efcab5e9337b3dfc8c91b7152a05219c3dfbc4/codes/20-8-4.json), this lowers the maximum check weight from ten to eight. The [comparison script](scripts/compare.py) counts 495 physical weight-four logicals in the earlier entry and 330 in this one. This count is invariant under qubit permutations and single-qubit Clifford operations. To reproduce the comparison, pass the pinned earlier JSON file to `python -B scripts/compare.py`.
 

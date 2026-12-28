@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · 求解者
 
-**竞赛记录**　单层分区的本地几何分为 **0.151479211**。
+**竞赛记录**　PR [#18604](https://github.com/unitaryfoundation/qldpc-challenge/pull/18604) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/20-8-4-c.html)显示 **g = 0.151**，r = 3.6056。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/f7e24726b77b5443f3eb35654bc438c8c2eec6e9/codes/20-8-4-c.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/e69584196b811ae35c89bd5a1cfd66fc56b267b9/codes/20-8-4-c.json)与本仓库归档一致。单层分区的本地几何分为 **0.151479211**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52289928988)。** [验证回执](evidence/official-receipt.json)记录了 4,110,000 次 RIS 快速搜索，未发现重量小于 4 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量不超过 8 分区的前沿。
 
 这个码用 20 个物理比特编码 8 个逻辑比特，码距为 4。X、Z 各六条校验，每条校验的重量都是 8。与 [@EthanFeld 此前的同参数单层 CSS 码](https://github.com/unitaryfoundation/qldpc-challenge/blob/b8efcab5e9337b3dfc8c91b7152a05219c3dfbc4/codes/20-8-4.json)相比，最大校验重量从 10 降到了 8。[对比脚本](scripts/compare.py)数出此前的码有 495 种重量四逻辑错误，这一版有 330 种，减少了三分之一。比特置换和单比特 Clifford 变换都保持这一计数不变，所以两码在这些变换下不等价。将上方链接对应的 JSON 文件路径作为参数传给 `python -B scripts/compare.py` 即可复核。
 
