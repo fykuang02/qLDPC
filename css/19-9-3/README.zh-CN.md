@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · 求解者
 
-**竞赛记录**　单层分区的本地几何分为 **0.118420991**。
+**竞赛记录**　已通过 PR [#18568](https://github.com/unitaryfoundation/qldpc-challenge/pull/18568) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/2d879f8513a6e11a5108cb6013c9cea5179243e5/codes/19-9-3-d.json)与本仓库归档一致。单层分区的本地几何分为 **0.118420991**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52257607739)。** [验证回执](evidence/official-receipt.json)记录了 4,092,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量 8 分区的前沿。
 
 选定版用 19 个物理比特编码 9 个逻辑比特。对 $n\le19$、$k\ge9$、$d\ge3$ 的二元 CSS 码，包括简并码，我们证明了[三个逐层下界](proof.zh-CN.md)。最大校验重量至少为 **8**。将最大重量限制在 8 时，重量三逻辑 Pauli 至少有 **62** 个。两项均取等时，重量四逻辑 Pauli 至少有 **358** 个。选定版和备选版都达到这三个下界。这里按物理 Pauli 算符计数，忽略整体相位并排除稳定子。
 
