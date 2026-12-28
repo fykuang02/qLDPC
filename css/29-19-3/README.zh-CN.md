@@ -4,7 +4,7 @@
 
 在同一个平面站点放置两个不同层的物理比特，可以改变两个比特各自参加的 Z 校验，同时保留该站点参加的 Z 校验集合。在列标签满足对易条件时，这样的交换可以降低重量三逻辑错误数。我们在 15 个站点上布置 29 个物理比特，编码 19 个逻辑比特，精确码距为 3。
 
-**竞赛记录**　已通过 PR [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/451a78466dc99c4b63e214347de0242be674a53f/codes/29-19-3.json)与本仓库归档一致。本地几何分为 **0.085781876**，参赛分区为二维双层、校验重量至少 9。
+**竞赛记录**　PR [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/29-19-3.html)显示 **g = 0.0858**，r = 2.8794。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/371f8cab16e543f5d4ef2f8829c17af1ae3699d5/codes/29-19-3.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/451a78466dc99c4b63e214347de0242be674a53f/codes/29-19-3.json)与本仓库归档一致。本地几何分为 **0.085781876**，参赛分区为二维双层、校验重量至少 9。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52123050917)。** [验证回执](evidence/official-receipt.json)记录了 4,272,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了双层二维、校验重量 9 及以上分区的前沿。
 

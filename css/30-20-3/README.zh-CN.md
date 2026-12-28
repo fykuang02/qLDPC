@@ -4,7 +4,7 @@
 
 30 个物理比特分布在 15 个平面站点，每站两层各一个比特。10 条独立校验编码 20 个逻辑比特，精确码距为 3。与 [29 比特码](../29-19-3/README.zh-CN.md)相比，站点数和最大校验重量不变，多编码一个逻辑比特。
 
-**竞赛记录**　已通过 PR [#18412](https://github.com/unitaryfoundation/qldpc-challenge/pull/18412) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/6925b91c60978f4e1bc21d4aefb26fbb462921e1/codes/30-20-3.json)与本仓库归档一致。双层二维分区，本地几何分 **0.083750236**。
+**竞赛记录**　PR [#18412](https://github.com/unitaryfoundation/qldpc-challenge/pull/18412) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/30-20-3.html)显示 **g = 0.0838**，r = 2.9093。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/bb96fdec3b43cd9a1505ace32b8a2b3ded1d45fa/codes/30-20-3.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/6925b91c60978f4e1bc21d4aefb26fbb462921e1/codes/30-20-3.json)与本仓库归档一致。双层二维分区，本地几何分 **0.083750236**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52128003954)。** [验证回执](evidence/official-receipt.json)记录了 4,290,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了双层二维、校验重量 9 及以上分区的前沿。
 

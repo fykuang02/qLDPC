@@ -4,7 +4,7 @@
 
 Ten checks of weight ten encode 13 logical qubits in 23 physical qubits at exact distance three. Each check connects ten sites by nearest-neighbor steps in one plane. Among binary CSS codes of these dimensions and distance at least three, **ten is the minimum possible maximum check weight**. With this cap, the design achieves the minimum of **122 weight-three logical Paulis**.
 
-**Competition record**  Submitted in PR [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/d9d62f2eaa1d1ef600afc98eb74de6a712981ac3/codes/23-13-3-b.json) matches this archive. The local geometric score is **0.120401275** in the single-layer cell.
+**Competition record**  PR [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/23-13-3-b.html) shows **g = 0.12** and r = 3.6056. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/510519986bde73616c2a9acc91aede9bb9747d77/codes/23-13-3-b.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/d9d62f2eaa1d1ef600afc98eb74de6a712981ac3/codes/23-13-3-b.json) match this archive. The local geometric score is **0.120401275** in the single-layer cell.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52134927428).** The [receipt](evidence/official-receipt.json) records 4,164,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weights of nine or more.
 

@@ -4,7 +4,7 @@
 
 This code encodes 14 logical qubits on 24 distinct sites in a plane. The five X checks and five Z checks each have weight 11. Starting from a design with one disconnected check, three pairs of label swaps and a new placement brought every check into a single nearest-neighbor component. The geometric score stayed constant while nine more double errors became correctable.
 
-**Competition record**  Submitted in PR [#18424](https://github.com/unitaryfoundation/qldpc-challenge/pull/18424). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/c7c1ffbda14cd3917315a44ef972fcae8b629604/codes/24-14-3-b.json) matches this archive. The single-layer geometric score is **0.124260290** by local calculation.
+**Competition record**  PR [#18424](https://github.com/unitaryfoundation/qldpc-challenge/pull/18424) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/24-14-3-b.html) shows **g = 0.124** and r = 3.6056. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/3d955da902ae18bd2e8ed49107bf0fed6fe6deb8/codes/24-14-3-b.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/c7c1ffbda14cd3917315a44ef972fcae8b629604/codes/24-14-3-b.json) match this archive. The single-layer geometric score is **0.124260290** by local calculation.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52142183367).** The [receipt](evidence/official-receipt.json) records 4,182,000 fast RIS trials with no refutation. The verifier found no exact duplicate and classified this code as advancing the single-layer frontier for check weights of nine or more.
 

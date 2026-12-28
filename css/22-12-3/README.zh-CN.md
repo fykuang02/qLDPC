@@ -10,7 +10,7 @@
 
 选定版和连通备选版同时达到三个下界。逐个计数物理 Pauli 算符，忽略整体相位，排除稳定子。[解析证明](proof.zh-CN.md)利用稳定子重量的非负多项式导出第三个下界，复核脚本还从矩阵独立验算。
 
-**竞赛记录**　已通过 PR [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/44811c28b18f8b1bc97e70aa245403294561fb38/codes/22-12-3-b.json)与本仓库归档一致。单层分区的本地几何分为 **0.116191440**。
+**竞赛记录**　PR [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/22-12-3-b.html)显示 **g = 0.116**，r = 3.6056。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/70e2d136e43eb07171f8062b13bd2cfaa4cc6d70/codes/22-12-3-b.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/44811c28b18f8b1bc97e70aa245403294561fb38/codes/22-12-3-b.json)与本仓库归档一致。单层分区的本地几何分为 **0.116191440**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52149490159)。** [验证回执](evidence/official-receipt.json)记录了 4,146,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。官方回执显示没有精确重复，提示与旧码的 WL 签名相同，并判定该码推进了单层二维、校验重量 9 及以上分区的前沿。
 

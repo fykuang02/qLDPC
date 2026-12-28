@@ -4,7 +4,7 @@
 
 Swapping the Z columns of qubits on different layers of one planar site preserves the set of Z checks incident on that site. Choosing swaps that preserve commutation lets us reduce the number of weight-three logical errors at fixed geometry. This code encodes 19 logical qubits on 29 physical qubits at 15 planar sites and has exact distance three.
 
-**Competition record**  Submitted in PR [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/451a78466dc99c4b63e214347de0242be674a53f/codes/29-19-3.json) matches this archive. The locally computed score is **0.085781876** in the bilayer cell for maximum check weight of nine or more.
+**Competition record**  PR [#18407](https://github.com/unitaryfoundation/qldpc-challenge/pull/18407) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/29-19-3.html) shows **g = 0.0858** and r = 2.8794. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/371f8cab16e543f5d4ef2f8829c17af1ae3699d5/codes/29-19-3.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/451a78466dc99c4b63e214347de0242be674a53f/codes/29-19-3.json) match this archive. The locally computed score is **0.085781876** in the bilayer cell for maximum check weight of nine or more.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52123050917).** The [receipt](evidence/official-receipt.json) records 4,272,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the bilayer frontier for check weights of nine or more.
 

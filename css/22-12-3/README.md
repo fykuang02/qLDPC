@@ -10,7 +10,7 @@ This design encodes 12 logical qubits on 22 planar sites at exact distance three
 
 Both connected designs below attain all three. Logical counts refer to physical operators up to phase and exclude stabilizers. The [proof](proof.md) derives the last bound from a nonnegative polynomial in the stabilizer weight. The script also verifies it from the matrices.
 
-**Competition record**  Submitted in PR [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/44811c28b18f8b1bc97e70aa245403294561fb38/codes/22-12-3-b.json) matches this archive. The local single-layer geometric score is **0.116191440**.
+**Competition record**  PR [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/22-12-3-b.html) shows **g = 0.116** and r = 3.6056. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/70e2d136e43eb07171f8062b13bd2cfaa4cc6d70/codes/22-12-3-b.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/44811c28b18f8b1bc97e70aa245403294561fb38/codes/22-12-3-b.json) match this archive. The local single-layer geometric score is **0.116191440**.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52149490159).** The [receipt](evidence/official-receipt.json) records 4,146,000 fast RIS trials with no refutation. The verifier found no exact duplicate, flagged the shared WL signature discussed below and classified this code as advancing the single-layer frontier for check weights of nine or more.
 

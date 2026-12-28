@@ -4,7 +4,7 @@
 
 这个码用 24 个不同的平面格点编码 14 个逻辑比特，精确码距为 3。五个 X 校验和五个 Z 校验的重量均为 11。初始版有一个校验不能仅靠最近邻边连通。经过三轮成对交换和格点重排，十个校验都实现了最近邻连通，几何分保持不变，可纠正的双错增加了 9 种。
 
-**竞赛记录**　已通过 PR [#18424](https://github.com/unitaryfoundation/qldpc-challenge/pull/18424) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/c7c1ffbda14cd3917315a44ef972fcae8b629604/codes/24-14-3-b.json)与本仓库归档一致。单层分区的本地几何分为 **0.124260290**。
+**竞赛记录**　PR [#18424](https://github.com/unitaryfoundation/qldpc-challenge/pull/18424) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/24-14-3-b.html)显示 **g = 0.124**，r = 3.6056。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/3d955da902ae18bd2e8ed49107bf0fed6fe6deb8/codes/24-14-3-b.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/c7c1ffbda14cd3917315a44ef972fcae8b629604/codes/24-14-3-b.json)与本仓库归档一致。单层分区的本地几何分为 **0.124260290**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52142183367)。** [验证回执](evidence/official-receipt.json)记录了 4,182,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。官方回执没有发现精确重复，判定该码推进了单层二维、校验重量 9 及以上分区的前沿。
 

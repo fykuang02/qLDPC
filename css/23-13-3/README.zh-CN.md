@@ -4,7 +4,7 @@
 
 这个码用 23 个物理比特编码 13 个逻辑比特，精确码距为 3。十个校验的重量都是 10，每个校验涉及的十个格点都能通过平面上的最近邻边连通。在同样参数、码距至少为 3 的二元 CSS 码中，**最大校验重量的下界是 10**。在这一重量上限下，**重量三逻辑 Pauli 数的下界是 122**。本码同时达到两项下界。
 
-**竞赛记录**　已通过 PR [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/d9d62f2eaa1d1ef600afc98eb74de6a712981ac3/codes/23-13-3-b.json)与本仓库归档一致。单层分区的本地几何分为 **0.120401275**。
+**竞赛记录**　PR [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/23-13-3-b.html)显示 **g = 0.12**，r = 3.6056。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/510519986bde73616c2a9acc91aede9bb9747d77/codes/23-13-3-b.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/d9d62f2eaa1d1ef600afc98eb74de6a712981ac3/codes/23-13-3-b.json)与本仓库归档一致。单层分区的本地几何分为 **0.120401275**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52134927428)。** [验证回执](evidence/official-receipt.json)记录了 4,164,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量 9 及以上分区的前沿。
 
