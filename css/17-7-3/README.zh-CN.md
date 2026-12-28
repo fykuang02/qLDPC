@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · 求解者
 
-**竞赛记录**　单层分区的本地几何分为 **0.183006524**。
+**竞赛记录**　已通过 PR [#18593](https://github.com/unitaryfoundation/qldpc-challenge/pull/18593) 正式提交。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/4ab2e955574561ccfd9ec7a9482d1651b84ed7b8/codes/17-7-3.json)与本仓库归档一致。单层分区的本地几何分为 **0.183006524**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52283549448)。** [验证回执](evidence/official-receipt.json)记录了 4,056,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量不超过 8 分区的前沿。此码的实际最大校验重量为 7。
 
 参赛版用 17 个物理比特编码 7 个逻辑比特。X、Z 各有五条校验，每条重量为 7，均沿最近邻边连通。与[已有的 15 比特单层码](https://github.com/unitaryfoundation/qldpc-challenge/blob/eebb71246476f60e581a91d97cf1c75a8a3975eb/codes/15-7-3.json)相比，增加两个物理比特，在相同逻辑比特数和码距下将最大校验重量从 8 降到 7。
 

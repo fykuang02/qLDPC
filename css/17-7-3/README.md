@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The local single-layer geometric score is **0.183006524**.
+**Competition record**  Submitted in PR [#18593](https://github.com/unitaryfoundation/qldpc-challenge/pull/18593). The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/4ab2e955574561ccfd9ec7a9482d1651b84ed7b8/codes/17-7-3.json) matches this archive. The local single-layer geometric score is **0.183006524**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52283549448).** The [receipt](evidence/official-receipt.json) records 4,056,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weight at most eight. Its actual maximum check weight is seven.
 
 This code encodes seven logical qubits in 17 physical qubits. All five X and five Z checks have weight seven. Each check is connected by nearest-neighbor edges. Compared with the [15-qubit single-layer entry](https://github.com/unitaryfoundation/qldpc-challenge/blob/eebb71246476f60e581a91d97cf1c75a8a3975eb/codes/15-7-3.json), two more physical qubits reduce the maximum check weight from eight to seven at the same dimension and distance.
 
