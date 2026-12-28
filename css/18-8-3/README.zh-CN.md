@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · 求解者
 
-**竞赛记录**　单层分区的本地几何分为 **0.197530852**。
+**竞赛记录**　PR [#18579](https://github.com/unitaryfoundation/qldpc-challenge/pull/18579) 于 2026 年 12 月 28 日合并。[官网记录](https://qecchallenge.com/codes/18-8-3-c.html)显示 **g = 0.198**，r = 3.0。[合并版本](https://github.com/unitaryfoundation/qldpc-challenge/blob/01ea06b382203b5d740ccf777709ca1a5c8334b9/codes/18-8-3-c.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/7b8f077df229a3bc76aaa4405e487dc839b7f1ac/codes/18-8-3-c.json)与本仓库归档一致。单层分区的本地几何分为 **0.197530852**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52264868471)。** [验证回执](evidence/official-receipt.json)记录了 4,074,000 次 RIS 快速搜索，未发现重量小于 3 的逻辑错误。指纹与 WL 签名均无重复，官方判定该码推进了单层二维、校验重量不超过 8 分区的前沿。此码的实际最大校验重量为 7。
 
 参赛版用 18 个物理比特编码 8 个逻辑比特。X 和 Z 校验各有 5 行，十个校验的重量均为 7，均可沿最近邻边连通。对于 $n\le18$、$k\ge8$、$d\ge3$ 的二元 CSS 码，最大校验重量最小为 7。在这个上限下，重量三逻辑 Pauli 数至少为 **56**。下列六个版本均达到这一界。计数时逐个计算物理算符，排除稳定子并忽略整体相位。
 

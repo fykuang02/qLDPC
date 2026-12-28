@@ -1,0 +1,107 @@
+{
+  "receipt_version": "1",
+  "submission": {
+    "path": "codes/18-8-3-c.json",
+    "sha256": "8ef7807f5cd46df4dad2eb9b36f88678c420b385a0e17d7e8ccece566269e86f",
+    "pull_request": 18579,
+    "pr_author": "fykuang02",
+    "base_sha": "7e915c517fa74f159a8fc894b05b190cc8757488",
+    "head_sha": "7b8f077df229a3bc76aaa4405e487dc839b7f1ac"
+  },
+  "trusted_validation": {
+    "verifier_commit": "7e915c517fa74f159a8fc894b05b190cc8757488",
+    "validator_source_sha256": "ee43ae99ef58000f5ef11e05c2753f74e33416947f661c58a2126ea1c6fe6a52",
+    "validator_seed": 2010687679,
+    "structural_result": "passed",
+    "distance_gate": {
+      "refuted": false,
+      "seed": 2010687679,
+      "seeds": [],
+      "trials": 0,
+      "budget_seconds": 0.0,
+      "deep": true,
+      "fast_trials": 4074000,
+      "fast_target": 4074000,
+      "fast_seconds": 5400.0,
+      "fast_alone": true,
+      "structural_trials": 0,
+      "fold_partitions": 0,
+      "fold_trials": 0,
+      "pure_type": null,
+      "stabilizer_words": 0,
+      "sisyphus": {
+        "sides": [],
+        "seconds_per_side": 0.0,
+        "search_seconds": 0.0,
+        "steps": 0,
+        "version": null,
+        "rejected": 0,
+        "failed": null
+      },
+      "ris_replaced": false,
+      "sisyphus_second": {
+        "sides": [],
+        "failed": null
+      },
+      "short_circuited_by": null,
+      "methods": [
+        "RIS-fast"
+      ],
+      "diff_class": "new",
+      "diff_reason": "no base counterpart"
+    }
+  },
+  "computed": {
+    "n": 18,
+    "k": 8,
+    "d": 3,
+    "family": "other",
+    "weight_class": "weight-8",
+    "locality_class": "local-2d-single",
+    "fingerprint": "c12f892d1ae49c2e",
+    "signature": "e69970874f3293c8"
+  },
+  "deduplication": {
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null
+  },
+  "frontier": {
+    "board_advancing": true,
+    "cell": [
+      "weight-8",
+      "local-2d-single"
+    ],
+    "dominated_by": []
+  },
+  "provenance": {
+    "authors": {
+      "value": [
+        "@fykuang02"
+      ],
+      "status": "self_reported"
+    },
+    "contributors": {
+      "value": [],
+      "status": "self_reported"
+    },
+    "model": {
+      "value": "GPT-6",
+      "status": "self_reported"
+    },
+    "harness": {
+      "value": "Codex",
+      "status": "self_reported"
+    },
+    "novelty": {
+      "value": null,
+      "status": "self_reported"
+    }
+  },
+  "routing": {
+    "status": "eligible_under_current_checks",
+    "reasons": [
+      "advances the weight-8 x local-2d-single board",
+      "literature novelty UNVERIFIED"
+    ]
+  }
+}

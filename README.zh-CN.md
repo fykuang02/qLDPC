@@ -12,7 +12,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 
 | 物理比特 → 逻辑比特 | 最大校验重量 | 重量三逻辑 Pauli 数 | 竞赛记录与研究状态 |
 |---|---:|---|---|
-| [18 → 8](css/18-8-3/README.zh-CN.md) | 7 | 六版均达到 **56** | 本地 g = 0.197530852 |
+| [18 → 8](css/18-8-3/README.zh-CN.md) | 7 | 六版均达到 **56** | [#18579](https://github.com/unitaryfoundation/qldpc-challenge/pull/18579) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52264868471) · [g = 0.198](https://qecchallenge.com/codes/18-8-3-c.html) |
 | [19 → 9](css/19-9-3/README.zh-CN.md) | 8 | 三版均达到 **62** | [#18568](https://github.com/unitaryfoundation/qldpc-challenge/pull/18568) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52257607739) · [g = 0.118](https://qecchallenge.com/codes/19-9-3-d.html) |
 | [20 → 10](css/20-10-3/README.zh-CN.md) | 8 | 三版均达到 **80** | [#18452](https://github.com/unitaryfoundation/qldpc-challenge/pull/18452) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52164396355) · [g = 0.106](https://qecchallenge.com/codes/20-10-3-c.html) |
 | [21 → 11](css/21-11-3/README.zh-CN.md) | 9 | 三版均达到 **88** | [#18442](https://github.com/unitaryfoundation/qldpc-challenge/pull/18442) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52157086618) · [g = 0.112](https://qecchallenge.com/codes/21-11-3.html) |

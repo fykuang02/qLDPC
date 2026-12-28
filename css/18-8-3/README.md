@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The local single-layer geometric score is **0.197530852**.
+**Competition record**  PR [#18579](https://github.com/unitaryfoundation/qldpc-challenge/pull/18579) merged on 28 December 2026. The [official listing](https://qecchallenge.com/codes/18-8-3-c.html) shows **g = 0.198** and r = 3.0. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/01ea06b382203b5d740ccf777709ca1a5c8334b9/codes/18-8-3-c.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/7b8f077df229a3bc76aaa4405e487dc839b7f1ac/codes/18-8-3-c.json) match this archive. The local single-layer geometric score is **0.197530852**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52264868471).** The [receipt](evidence/official-receipt.json) records 4,074,000 fast RIS trials with no refutation. The verifier found no fingerprint or WL match and classified this code as advancing the single-layer frontier for check weight at most eight. Its actual maximum check weight is seven.
 
 The competition design encodes eight logical qubits in 18 physical qubits. Each of its five X and five Z checks has weight seven and connects through nearest-neighbor edges. It attains the minimum possible maximum check weight for binary CSS codes with $n\le18$, $k\ge8$ and $d\ge3$. With that cap, **56** physical weight-three logical Paulis are unavoidable. All six designs below attain this bound. Counts exclude stabilizers and ignore global phase.
 
