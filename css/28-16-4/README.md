@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Locally verified. The bilayer geometric score from the submitted coordinates is **0.112867069**.
+**Competition record**  PR [#19107](https://github.com/unitaryfoundation/qldpc-challenge/pull/19107) is open. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/628323870a6e6a5d00d92db786ac85dc87cae63f/codes/28-16-4.json) matches this archive. The official listing is pending. The local bilayer geometric score is **0.112867069**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52593244133).** The [receipt](evidence/official-receipt.json) records 4,254,000 fast RIS trials with no refutation. The verifier found no exact or WL match and classified the entry as advancing the bilayer CSS frontier in the weight-nine-and-above division.
 
 This design encodes sixteen logical qubits in 28 physical qubits at distance four. It adds two logical qubits for two additional physical qubits compared with the [26-qubit design](../26-14-4/README.md). At the same physical length the [distance-three version](../28-18-3/README.md) encodes eighteen logical qubits.
 
