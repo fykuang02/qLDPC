@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02)
 
-用有限数量的校验能编码多少个逻辑比特？为了缩小布局直径、减少低重量逻辑错误或改善纠错表现，应该怎样选码？码距三的 CSS 码各用 5 行 X 和 5 行 Z 校验。码距四的 [[20,8,4]] 和 [[22,10,4]] 码两侧各用 6 行。另有一个 13 比特的一般稳定子码。
+用有限数量的校验能编码多少个逻辑比特？为了缩小布局直径、减少低重量逻辑错误或改善纠错表现，应该怎样选码？码距三的 CSS 码各用 5 行 X 和 5 行 Z 校验。码距四的 [[20,8,4]]、[[22,10,4]] 和 [[24,12,4]] 码两侧各用 6 行。另有一个 13 比特的一般稳定子码。
 
 ## 码表
 
@@ -21,6 +21,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 | [22 → 10，码距 4](css/22-10-4/README.zh-CN.md) | 10 | **0**，重量四最少 **504** | [#19038](https://github.com/unitaryfoundation/qldpc-challenge/pull/19038) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52562170017) · [g = 0.172](https://qecchallenge.com/codes/22-10-4.html) |
 | [22 → 12](css/22-12-3/README.zh-CN.md) | 10 | 三版均达到 **100** | [#18430](https://github.com/unitaryfoundation/qldpc-challenge/pull/18430) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52149490159) · [g = 0.116](https://qecchallenge.com/codes/22-12-3-b.html) |
 | [23 → 13](css/23-13-3/README.zh-CN.md) | 10 | 三版均达到 **122** | [#18416](https://github.com/unitaryfoundation/qldpc-challenge/pull/18416) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52134927428) · [g = 0.12](https://qecchallenge.com/codes/23-13-3-b.html) |
+| [24 → 12，码距 4](css/24-12-4/README.zh-CN.md) | 10 | **0**，重量四最少 **732** | 本地验证通过，实测 g = 0.125 |
 | [24 → 14](css/24-14-3/README.zh-CN.md) | 11 | 三版均达到 **136** | [#18424](https://github.com/unitaryfoundation/qldpc-challenge/pull/18424) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52142183367) · [g = 0.124](https://qecchallenge.com/codes/24-14-3-b.html) |
 | [25 → 15](css/25-15-3/README.zh-CN.md) | 11 | 上榜版 175，备选版 **160** | [官网 g = 0.0996](https://qecchallenge.com/codes/25-15-3.html) · [#16747](https://github.com/unitaryfoundation/qldpc-challenge/pull/16747) · [布局更新 #16832](https://github.com/unitaryfoundation/qldpc-challenge/pull/16832) |
 | [26 → 16](css/26-16-3/README.zh-CN.md) | 12 | 上榜版 203，备选版 **180** | [官网 g = 0.109](https://qecchallenge.com/codes/26-16-3.html) · [#17197](https://github.com/unitaryfoundation/qldpc-challenge/pull/17197) |
@@ -35,6 +36,8 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 [20 比特码距四证明](css/20-8-4/proof.zh-CN.md)覆盖物理比特数至多 20、逻辑比特数至少 8、码距至少 4 的二元 CSS 码，允许简并。最大校验重量至少为 **8**。在这一上限下，重量四逻辑错误至少有 **330** 种。[参赛版](css/20-8-4/README.zh-CN.md)同时达到两个下界，且在理想综合征测量与最小重量恢复下可纠正 1,710 种双错中的 **1,392** 种。
 
 [22 比特码距四证明](css/22-10-4/proof.zh-CN.md)覆盖物理比特数至多 22、逻辑比特数至少 10、码距至少 4 的二元 CSS 码，允许简并。[参赛版](css/22-10-4/README.zh-CN.md)同时达到最大校验重量 **10**、校验总重量 **108** 和重量四逻辑错误 **504** 种这三个下界。理想综合征测量下，任意最小重量恢复均可纠正 2,079 种双错中的 **1,679** 种。
+
+[24 比特码距四证明](css/24-12-4/proof.zh-CN.md)覆盖物理比特数至多 24、逻辑比特数至少 12、码距至少 4 的二元 CSS 码，允许简并。[参赛版](css/24-12-4/README.zh-CN.md)的最大校验重量 **10**、校验总重量 **120** 和重量四逻辑错误数 **732** 均达到下界。理想读出下，最小重量恢复可纠正 **1,994 / 2,484** 种双错，达到上界。12 个校验均通过最近邻连通。
 
 [17 比特证明](css/17-7-3/proof.zh-CN.md)、[18 比特证明](css/18-8-3/proof.zh-CN.md)、[19 比特证明](css/19-9-3/proof.zh-CN.md)、[20 比特码距三证明](css/20-10-3/proof.zh-CN.md)、[21 比特证明](css/21-11-3/proof.zh-CN.md)、[22 比特证明](css/22-12-3/proof.zh-CN.md)、[23 比特证明](css/23-13-3/README.zh-CN.md)、[24 比特证明](css/24-14-3/README.zh-CN.md)、[25 比特证明](css/25-15-3/proof.md)、[26 比特证明](css/26-16-3/proof.md)、[27 比特证明](css/27-17-3/note.md)、[28 比特证明](css/28-18-3/evidence/submission-note.md)、[29 比特证明](css/29-19-3/evidence/submission-note.md)和 [30 比特证明](css/30-20-3/evidence/submission-note.md)给出了最大校验重量的紧下界。每条结论适用于物理比特数不超过该行、逻辑比特数不少于该行、码距至少为三的二元 CSS 码，允许简并。在对应的校验重量上限下，17 比特五版、18 比特六版、19 至 24 比特各三版、25 和 26 比特备选版、30 比特选定版和连通版分别达到了 **36**、**56**、**62**、**80**、**88**、**100**、**122**、**136**、**160**、**180** 和 **280** 的重量三逻辑错误下界。这里逐个计算物理 Pauli 算符，忽略整体相位，排除稳定子。
 
@@ -60,7 +63,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 python -B scripts/check_all.py
 ```
 
-[统一脚本](scripts/check_all.py)先核对 25 至 28 比特的 14 份 CSS 研究布局，对应 13 组不同的有序校验矩阵。另从初始坐标重建 [28 比特参赛布局](css/28-18-3/layout/README.md)。25 比特原布局与紧凑布局共用矩阵。矩阵表示不同仍有可能是等价码。[26 比特其他矩阵](css/26-16-3/variants/README.md)和 [27 比特其他矩阵](css/27-17-3/variants/README.md)各保留每组矩阵的代表布局。脚本输出重量至多二的错误覆盖的综合征数 B、最大校验直径 r 和这些单层布局的几何分 $g=4kd^2/(nr^4)$，随后执行各目录的复核脚本，包括 17 至 24 比特的二十九个码距三版本、20 和 22 比特各五个码距四版本，以及 29、30 比特双层布局。[重放布局优化](css/27-17-3/layout/README.md)及重跑外部求解器需另装依赖。
+[统一脚本](scripts/check_all.py)先核对 25 至 28 比特的 14 份 CSS 研究布局，对应 13 组不同的有序校验矩阵。另从初始坐标重建 [28 比特参赛布局](css/28-18-3/layout/README.md)。25 比特原布局与紧凑布局共用矩阵。矩阵表示不同仍有可能是等价码。[26 比特其他矩阵](css/26-16-3/variants/README.md)和 [27 比特其他矩阵](css/27-17-3/variants/README.md)各保留每组矩阵的代表布局。脚本输出重量至多二的错误覆盖的综合征数 B、最大校验直径 r 和这些单层布局的几何分 $g=4kd^2/(nr^4)$，随后执行各目录的复核脚本，包括 17 至 24 比特的二十九个码距三版本、20、22 和 24 比特各五个码距四版本，以及 29、30 比特双层布局。[重放布局优化](css/27-17-3/layout/README.md)及重跑外部求解器需另装依赖。
 
 ## 来源与署名
 
