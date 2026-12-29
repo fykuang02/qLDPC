@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  PR [#19078](https://github.com/unitaryfoundation/qldpc-challenge/pull/19078) is open. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/c3022ae09fa8307e4ac38693dd5b55783b5e7eee/codes/26-14-4.json) matches this archive. The official listing is pending. The local bilayer geometric score is **0.106362718**.
+**Competition record**  PR [#19078](https://github.com/unitaryfoundation/qldpc-challenge/pull/19078) was merged. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/b78a0cb70676452b6a4d29ee48591c067ab170e9/codes/26-14-4.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/c3022ae09fa8307e4ac38693dd5b55783b5e7eee/codes/26-14-4.json) match this archive. The [official listing](https://qecchallenge.com/codes/26-14-4.html) shows **g = 0.106** and r = 3.0. The local bilayer geometric score is **0.106362718**.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52583200591).** The [receipt](evidence/official-receipt.json) records 4,218,000 fast RIS trials with no refutation. The verifier found no exact or WL match and classified the entry as advancing the bilayer CSS frontier in the weight-nine-and-above division.
 
