@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　PR [#19107](https://github.com/unitaryfoundation/qldpc-challenge/pull/19107) 已正式提交，等待合并。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/628323870a6e6a5d00d92db786ac85dc87cae63f/codes/28-16-4.json)与本仓库归档一致。官网尚未收录。按六位小数坐标计算的双层几何分为 **0.112867069**。
+**竞赛记录**　PR [#19107](https://github.com/unitaryfoundation/qldpc-challenge/pull/19107) 已合并。[合并文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/f1ddc73544c746e9dcd3d929bdbfad9f2094bc9a/codes/28-16-4.json)、[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/628323870a6e6a5d00d92db786ac85dc87cae63f/codes/28-16-4.json)与本仓库归档一致。[官网条目](https://qecchallenge.com/codes/28-16-4.html)显示 **g = 0.113**，r = 3.0001。按六位小数坐标计算的双层几何分为 **0.112867069**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52593244133)。** [验证回执](evidence/official-receipt.json)记录了 4,254,000 次快速 RIS 搜索，未找到反例。官方未发现相同指纹或 WL 匹配，判定该码推进了最大校验重量九及以上分区的双层 CSS 前沿。
 
