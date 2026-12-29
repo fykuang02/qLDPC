@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　已通过本地验证。按投稿坐标计算的双层几何分为 **0.106362718**。
+**竞赛记录**　PR [#19078](https://github.com/unitaryfoundation/qldpc-challenge/pull/19078) 已正式提交，等待合并。[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/c3022ae09fa8307e4ac38693dd5b55783b5e7eee/codes/26-14-4.json)与本仓库归档一致。官网尚未收录。按六位小数坐标计算的双层几何分为 **0.106362718**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52583200591)。** [验证回执](evidence/official-receipt.json)记录了 4,218,000 次快速 RIS 搜索，未找到反例。官方未发现相同指纹或 WL 匹配，判定该码推进了最大校验重量九及以上分区的双层 CSS 前沿。
 
 这个码用 26 个物理比特编码 14 个逻辑比特，码距为四。与[单层的 24 比特码](../24-12-4/README.zh-CN.md)相比，增加两个物理比特可以多编码两个逻辑比特，最大校验重量从 10 增至 12。相同物理长度下，[码距三版本](../26-16-3/README.zh-CN.md)可编码 16 个逻辑比特。
 
