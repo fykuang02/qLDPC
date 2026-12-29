@@ -1,0 +1,26 @@
+{
+ "name": "[[26,14,4]] bilayer CSS code with disjoint logical quadruples",
+ "d": 4,
+ "solver": "CryptoMiniSat 5.14 SAT",
+ "encoding": "selector",
+ "sides": {
+  "X": {
+   "value": 4,
+   "exact": true,
+   "status": "UNSAT",
+   "secs": 0.2,
+   "note": "no logical < 4 exists"
+  },
+  "Z": {
+   "value": 4,
+   "exact": true,
+   "status": "UNSAT",
+   "secs": 0.0,
+   "note": "no logical < 4 exists"
+  }
+ },
+ "tlim_per_solve": 120,
+ "logical_classes": 14,
+ "symmetry": false,
+ "d_exact": true
+}
