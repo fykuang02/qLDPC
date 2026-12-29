@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  PR [#19038](https://github.com/unitaryfoundation/qldpc-challenge/pull/19038) is open. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/a20ce0e3f22e05741a81ec87cb384ba26f00caff/codes/22-10-4.json) matches this archive. The official listing is pending. The local single-layer geometric score is **0.172135467**.
+**Competition record**  PR [#19038](https://github.com/unitaryfoundation/qldpc-challenge/pull/19038) was merged. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/b3a985867ead65fabafe51b6f7b5afd191d2c7c5/codes/22-10-4.json) and the [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/a20ce0e3f22e05741a81ec87cb384ba26f00caff/codes/22-10-4.json) match this archive. The [official listing](https://qecchallenge.com/codes/22-10-4.html) shows **g = 0.172** and r = 3.6056. The local single-layer geometric score is **0.172135467**.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52562170017).** The [receipt](evidence/official-receipt.json) records 4,146,000 fast RIS trials with no refutation. The verifier found no exact or WL match and classified the entry as advancing the single-layer CSS frontier in the weight-nine-and-above division.
 
