@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Locally verified. The single-layer geometric score computed from the submitted coordinates is **0.125**.
+**Competition record**  PR [#19059](https://github.com/unitaryfoundation/qldpc-challenge/pull/19059) is open. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/1ca933786fda82581babe62127f87ba46244241a/codes/24-12-4-c.json) matches this archive. The official listing is pending. The local single-layer geometric score is **0.125**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52575470361).** The [receipt](evidence/official-receipt.json) records 4,182,000 fast RIS trials with no refutation. The verifier found no exact or WL match and classified the entry as advancing the single-layer CSS frontier in the weight-nine-and-above division.
 
 This design encodes twelve logical qubits in 24 physical qubits at distance four. The [22-qubit design](../22-10-4/README.md) encodes ten with the same maximum check weight. The [24-qubit distance-three design](../24-14-3/README.md) encodes fourteen.
 
