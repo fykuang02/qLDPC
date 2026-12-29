@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Locally verified. The single-layer score computed from the six-decimal coordinates is **0.172135467**.
+**Competition record**  PR [#19038](https://github.com/unitaryfoundation/qldpc-challenge/pull/19038) is open. The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/a20ce0e3f22e05741a81ec87cb384ba26f00caff/codes/22-10-4.json) matches this archive. The official listing is pending. The local single-layer geometric score is **0.172135467**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52562170017).** The [receipt](evidence/official-receipt.json) records 4,146,000 fast RIS trials with no refutation. The verifier found no exact or WL match and classified the entry as advancing the single-layer CSS frontier in the weight-nine-and-above division.
 
 This code stores ten logical qubits in 22 physical qubits at distance four. The [20-qubit distance-four design](../20-8-4/README.md) encodes eight. Both use six checks of each type. Moving to 22 qubits raises the smallest possible maximum check weight from eight to ten. The [22-qubit distance-three design](../22-12-3/README.md) encodes twelve.
 
