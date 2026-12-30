@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Local verification complete. Submission pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/ff92bd94875495fad7a8a8a5c1933b59f117cf80/codes/42-30-3-b.json) matches this archive. PR [#19412](https://github.com/unitaryfoundation/qldpc-challenge/pull/19412) is open for review. The official listing is pending. The local bilayer geometric score is **0.038038047**. Local checks passed and official verification is pending.
 
 This design encodes 30 logical qubits in 42 physical qubits. Relative to the [41-qubit code](../41-29-3/README.md), filling the last vacancy preserves the ideal triangular check diameter $\sqrt{13}$ and raises the check weight from sixteen to seventeen. The [existing QEC Challenge code by @mathysrennela](https://github.com/unitaryfoundation/qldpc-challenge/blob/6ed2d5396b08f2b073f0f97bed6e2493f4c869b2/codes/42-30-3.json) has maximum check weight 21 and no layout. This directory documents an independent construction under `42-30-3-b.json`.
 
