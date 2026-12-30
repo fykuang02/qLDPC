@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/0c271f8d078410f28b0c82ffe07ef0a6318b3048/codes/45-33-3.json) matches this archive. PR [#19453](https://github.com/unitaryfoundation/qldpc-challenge/pull/19453) is open for review. The official listing is pending. The local bilayer geometric score is **0.039051989**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/0c271f8d078410f28b0c82ffe07ef0a6318b3048/codes/45-33-3.json) matches this archive. PR [#19453](https://github.com/unitaryfoundation/qldpc-challenge/pull/19453) is open for review. The official listing is pending. The local bilayer geometric score is **0.039051989**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52798059335).** The [official receipt](evidence/official-receipt.json) records 4,560,000 fast RIS trials with no refutation. The orbit-fold trial count was 0. The verifier classified the entry as advancing the bilayer CSS frontier. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 33 logical qubits in 45 physical qubits. All 22 sites of the [44-qubit design](../44-32-3/README.md) were full. Adding a site left some perimeter positions without admissible labels in the inversion-based trials. Assigning the two sides independently and solving for the order within double sites maintained the original ideal diameter.
 
