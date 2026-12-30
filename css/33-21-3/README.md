@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/63fd527a102615f4ed2e60df1ea7c25b977f33a6/codes/33-21-3.json) matches this archive. PR [#19320](https://github.com/unitaryfoundation/qldpc-challenge/pull/19320) is open for review. The official listing is pending. The local bilayer geometric score is **0.033888578**.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/63fd527a102615f4ed2e60df1ea7c25b977f33a6/codes/33-21-3.json) matches this archive. PR [#19320](https://github.com/unitaryfoundation/qldpc-challenge/pull/19320) was merged. The [merged file](https://github.com/unitaryfoundation/qldpc-challenge/blob/33c22540c655d6d7d7123c7b53e92605ea207d5e/codes/33-21-3.json) matches the submission. The [official listing](https://qecchallenge.com/codes/33-21-3.html) shows **g = 0.0339** and r = 3.6056. The official index classifies distance three as `exact`. The local bilayer geometric score is **0.033888578**.
 
 **[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52677795620).** The [official receipt](evidence/official-receipt.json) records 4,344,000 fast RIS trials and 50,000 orbit-fold trials with no refutation. The verifier classified the entry as advancing the bilayer CSS frontier. The receipt flags sampling depth. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
