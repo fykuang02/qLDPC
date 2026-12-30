@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Local verification complete. Submission pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/c11d497d46b41598c2dc61bb5e3860d36a602750/codes/34-22-3.json) matches this archive. PR [#19326](https://github.com/unitaryfoundation/qldpc-challenge/pull/19326) is open for review. The official listing is pending. The local bilayer geometric score is **0.034458134**. Local checks passed and official verification is pending.
 
 This design encodes 22 logical qubits in 34 physical qubits. Compared with our [33-qubit entry](../33-21-3/README.md), one extra physical qubit adds one logical qubit at the same distance and the same minimum count of **196** weight-three logicals. Each of the twelve checks now touches thirteen qubits. The [proof](proof.md) establishes the minimum cap and the full tradeoff between total check weight and weight-three logicals.
 
