@@ -20,6 +20,8 @@ STUDIES = (
     ("css/26-14-4", "scripts/decoder.py"),
     ("css/28-16-4", "scripts/check.py"),
     ("css/28-16-4", "scripts/decoder.py"),
+    ("css/32-20-4", "scripts/check.py"),
+    ("css/32-20-4", "scripts/decoder.py"),
     ("css/17-7-3", "scripts/check_bounds.py"),
     ("css/17-7-3", "scripts/layout.py"),
     ("css/17-7-3", "scripts/decoder.py"),
