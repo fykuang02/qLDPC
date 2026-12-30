@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/902aff192f697f84b484d393a2f27f9e78f86bdb/codes/43-31-3.json) matches this archive. PR [#19424](https://github.com/unitaryfoundation/qldpc-challenge/pull/19424) is open for review. The official listing is pending. The local bilayer geometric score is **0.038391291**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/902aff192f697f84b484d393a2f27f9e78f86bdb/codes/43-31-3.json) matches this archive. PR [#19424](https://github.com/unitaryfoundation/qldpc-challenge/pull/19424) is open for review. The official listing is pending. The local bilayer geometric score is **0.038391291**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52772372492).** The [official receipt](evidence/official-receipt.json) records 4,524,000 fast RIS trials and 50,000 orbit-fold trials with no refutation. The verifier classified the entry as advancing the bilayer CSS frontier. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 31 logical qubits in 43 physical qubits. Adding a qubit to the parameter point of the [42-qubit design](../42-30-3/README.md) requires a 22nd site. Assigning columns to the twelve outer sites before filling the interior retains the ideal triangular lattice diameter $\sqrt{13}$.
 
