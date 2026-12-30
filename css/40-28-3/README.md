@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/ccf7a4bdd484d7bdf1e23e52d31a5ad05f94d556/codes/40-28-3.json) matches this archive. PR [#19392](https://github.com/unitaryfoundation/qldpc-challenge/pull/19392) is open for review. The official listing is pending. The local bilayer geometric score is **0.037277286**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/ccf7a4bdd484d7bdf1e23e52d31a5ad05f94d556/codes/40-28-3.json) matches this archive. PR [#19392](https://github.com/unitaryfoundation/qldpc-challenge/pull/19392) is open for review. The official listing is pending. The local bilayer geometric score is **0.037277286**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52739083978).** The [official receipt](evidence/official-receipt.json) records 4,470,000 fast RIS trials and 50,000 orbit-fold trials with no refutation. The verifier classified the entry as advancing the bilayer CSS frontier. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 28 logical qubits in 40 physical qubits. Filling the last vacancy of the [39-qubit patch](../39-27-3/README.md) adds one logical qubit and retains the ideal triangular check diameter $\sqrt{13}$. Each of the twelve checks now weighs sixteen, up from fifteen.
 

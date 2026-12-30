@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/ccf7a4bdd484d7bdf1e23e52d31a5ad05f94d556/codes/40-28-3.json)与本目录归档一致。已正式提交 PR [#19392](https://github.com/unitaryfoundation/qldpc-challenge/pull/19392)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.037277286**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/ccf7a4bdd484d7bdf1e23e52d31a5ad05f94d556/codes/40-28-3.json)与本目录归档一致。已正式提交 PR [#19392](https://github.com/unitaryfoundation/qldpc-challenge/pull/19392)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.037277286**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52739083978)**。[官方回执](evidence/official-receipt.json)记录了 4,470,000 次快速 RIS 试验和 50,000 次轨道折叠试验，未找到重量低于三的逻辑错误。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 40 个物理比特编码 28 个逻辑比特。相比[上轮 39 比特码](../39-27-3/README.zh-CN.md)，填满最后一个空位，多编码一个逻辑比特，理想格点最大校验直径保持在 $\sqrt{13}$。代价是每条校验从十五增到十六个比特。
 
