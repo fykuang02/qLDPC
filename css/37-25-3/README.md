@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/90ac9873f48f3beaae2c24045e95d9731252fb3f/codes/37-25-3.json) matches this archive. PR [#19355](https://github.com/unitaryfoundation/qldpc-challenge/pull/19355) is open for review. The official listing is pending. The local bilayer geometric score is **0.035982081**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/90ac9873f48f3beaae2c24045e95d9731252fb3f/codes/37-25-3.json) matches this archive. PR [#19355](https://github.com/unitaryfoundation/qldpc-challenge/pull/19355) is open for review. The official listing is pending. The local bilayer geometric score is **0.035982081**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52709866503).** The [official receipt](evidence/official-receipt.json) records 4,416,000 fast RIS trials and 50,000 orbit-fold trials with no refutation. The verifier classified the entry as advancing the bilayer CSS frontier. The receipt flags sampling depth. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 25 logical qubits in 37 physical qubits. Compared with the [36-qubit entry](../36-24-3/README.md), one additional physical qubit gives one additional logical qubit at distance three, keeping twelve checks of weight fourteen. The [proof](proof.md) establishes three sharp bounds for the selected code.
 
