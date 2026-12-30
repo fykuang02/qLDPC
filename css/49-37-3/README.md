@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Local verification passed. Submission pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/8c0589900eee7da94fbdb9c0ea15326861f9cd10/codes/49-37-3.json) matches this archive. PR [#19503](https://github.com/unitaryfoundation/qldpc-challenge/pull/19503) is open for review. The official listing is pending. The local bilayer geometric score is **0.026545664**. Local checks passed and official verification is pending.
 
 This design encodes 37 logical qubits in 49 physical qubits. The [48-qubit code](../48-36-3/README.md) filled 24 sites. Adding one singly occupied site, changing the label sets and reassigning qubits kept the ideal maximum check diameter at four.
 
