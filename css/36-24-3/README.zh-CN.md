@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　本地验证通过，待投稿。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/22245af1dfbe5ce27ac4f85a4164af9981b56ef6/codes/36-24-3.json)与本目录归档一致。已正式提交 PR [#19334](https://github.com/unitaryfoundation/qldpc-challenge/pull/19334)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.035502320**。本地验证已通过，等待官方验证。
 
 这个码用 36 个物理比特编码 24 个逻辑比特，码率为 **2/3**。与[上轮 35 比特码](../35-23-3/README.zh-CN.md)相比，新增一个物理比特和一个逻辑比特，码距仍为三，最大校验重量从 13 提到 14。[证明](proof.zh-CN.md)说明在这一参数范围内，最大校验重量至少为 14，并给出各个总校验重量对应的最小重量三逻辑错误数。
 
