@@ -42,7 +42,7 @@ Follow a length to find the matrices, coordinates, evidence and reproduction ins
 | [40 physical, 28 logical, distance 3](css/40-28-3/README.md) | 16 | 339 initial · **334** selected | [#19392](https://github.com/unitaryfoundation/qldpc-challenge/pull/19392) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52739083978) · [g = 0.0373](https://qecchallenge.com/codes/40-28-3.html) |
 | [41 physical, 29 logical, distance 3](css/41-29-3/README.md) | 16 | 373 initial · **370** selected | [#19398](https://github.com/unitaryfoundation/qldpc-challenge/pull/19398) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52748837008) · [g = 0.0377](https://qecchallenge.com/codes/41-29-3.html) |
 | [42 physical, 30 logical, distance 3](css/42-30-3/README.md) | 17 | 390 initial · **388** selected | [#19412](https://github.com/unitaryfoundation/qldpc-challenge/pull/19412) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52761830808) · Local g = 0.038038047 |
-| [43 physical, 31 logical, distance 3](css/43-31-3/README.md) | 18 | 414 initial · **406** selected | Local g = 0.038391291, submission pending |
+| [43 physical, 31 logical, distance 3](css/43-31-3/README.md) | 18 | 414 initial · **406** selected | [#19424](https://github.com/unitaryfoundation/qldpc-challenge/pull/19424) · Local g = 0.038391291 |
 | [13 physical, 6 logical](stabilizer/13-6-3/README.md) | 10 → 7 | 122 seed · 78 on board, 77 classes | [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372) · [g = 0.115](https://qecchallenge.com/codes/13-6-3.html) · [CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589) |
 
 ### What is optimal?
