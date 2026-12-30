@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/70839fcab48f255577c342a5349da43a2d0bbebe/codes/46-34-3.json) matches this archive. PR [#19459](https://github.com/unitaryfoundation/qldpc-challenge/pull/19459) is open for review. The official listing is pending. The local bilayer geometric score is **0.039360685**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/70839fcab48f255577c342a5349da43a2d0bbebe/codes/46-34-3.json) matches this archive. PR [#19459](https://github.com/unitaryfoundation/qldpc-challenge/pull/19459) is open for review. The official listing is pending. The local bilayer geometric score is **0.039360685**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52809925906).** The [official receipt](evidence/official-receipt.json) records 4,578,000 fast RIS trials with no refutation. The orbit-fold trial count was 0. The verifier classified the entry as advancing the bilayer CSS frontier. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 34 logical qubits in 46 physical qubits. The [45-qubit layout](../45-33-3/README.md) has one singly occupied site. Filling it makes the exclusion constraints between distant sites harder to satisfy. We redesigned the patch and the column assignment together. The ideal diameter stays the same, and every projected check remains connected after deleting any one nearest-neighbor edge.
 

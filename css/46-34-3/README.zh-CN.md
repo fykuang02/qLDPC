@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/70839fcab48f255577c342a5349da43a2d0bbebe/codes/46-34-3.json)与本目录归档一致。已正式提交 PR [#19459](https://github.com/unitaryfoundation/qldpc-challenge/pull/19459)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.039360685**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/70839fcab48f255577c342a5349da43a2d0bbebe/codes/46-34-3.json)与本目录归档一致。已正式提交 PR [#19459](https://github.com/unitaryfoundation/qldpc-challenge/pull/19459)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.039360685**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52809925906)**。[官方回执](evidence/official-receipt.json)记录了 4,578,000 次快速 RIS 试验，未找到重量低于三的逻辑错误。轨道折叠试验次数为 0。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 46 个物理比特编码 34 个逻辑比特。[45 比特码](../45-33-3/README.zh-CN.md)仍有一个单占站。把这个站也改成双占后，远距站点之间禁止共享校验的约束变得更强。我们重新枚举站点外形，再安排校验列。最终保留了原来的理想直径，每个校验投影删去任意一条近邻边后仍连通。
 
