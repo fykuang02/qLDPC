@@ -1,0 +1,107 @@
+{
+  "receipt_version": "1",
+  "submission": {
+    "path": "codes/49-37-3.json",
+    "sha256": "829a434d7873af1d22c9ee6692ffb46dbfdf63c6ca10148a865d33ad258f0dd4",
+    "pull_request": 19503,
+    "pr_author": "fykuang02",
+    "base_sha": "6e818fa4f47e1b11a3920b296b209458f007c1cd",
+    "head_sha": "8c0589900eee7da94fbdb9c0ea15326861f9cd10"
+  },
+  "trusted_validation": {
+    "verifier_commit": "6e818fa4f47e1b11a3920b296b209458f007c1cd",
+    "validator_source_sha256": "7aaddabd57be02de68fb2e4db0dcabe4689d2e34df71f1656788ca218ddbd330",
+    "validator_seed": 926009917,
+    "structural_result": "passed",
+    "distance_gate": {
+      "refuted": false,
+      "seed": 926009917,
+      "seeds": [],
+      "trials": 0,
+      "budget_seconds": 0.0,
+      "deep": true,
+      "fast_trials": 4632000,
+      "fast_target": 4632000,
+      "fast_seconds": 5400.0,
+      "fast_alone": true,
+      "structural_trials": 0,
+      "fold_partitions": 0,
+      "fold_trials": 0,
+      "pure_type": null,
+      "stabilizer_words": 0,
+      "sisyphus": {
+        "sides": [],
+        "seconds_per_side": 0.0,
+        "search_seconds": 0.0,
+        "steps": 0,
+        "version": null,
+        "rejected": 0,
+        "failed": null
+      },
+      "ris_replaced": false,
+      "sisyphus_second": {
+        "sides": [],
+        "failed": null
+      },
+      "short_circuited_by": null,
+      "methods": [
+        "RIS-fast"
+      ],
+      "diff_class": "new",
+      "diff_reason": "no base counterpart"
+    }
+  },
+  "computed": {
+    "n": 49,
+    "k": 37,
+    "d": 3,
+    "family": "other",
+    "weight_class": "weight-9plus",
+    "locality_class": "local-2d-bilayer",
+    "fingerprint": "7776b89e3c4b9909",
+    "signature": "ffa49cab6249b9fb"
+  },
+  "deduplication": {
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null
+  },
+  "frontier": {
+    "board_advancing": true,
+    "cell": [
+      "weight-9plus",
+      "local-2d-bilayer"
+    ],
+    "dominated_by": []
+  },
+  "provenance": {
+    "authors": {
+      "value": [
+        "@fykuang02"
+      ],
+      "status": "self_reported"
+    },
+    "contributors": {
+      "value": [],
+      "status": "self_reported"
+    },
+    "model": {
+      "value": "GPT-6",
+      "status": "self_reported"
+    },
+    "harness": {
+      "value": "Codex",
+      "status": "self_reported"
+    },
+    "novelty": {
+      "value": null,
+      "status": "self_reported"
+    }
+  },
+  "routing": {
+    "status": "eligible_under_current_checks",
+    "reasons": [
+      "advances the weight-9plus x local-2d-bilayer board",
+      "literature novelty UNVERIFIED"
+    ]
+  }
+}
