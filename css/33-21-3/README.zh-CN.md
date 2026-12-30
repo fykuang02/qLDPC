@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/63fd527a102615f4ed2e60df1ea7c25b977f33a6/codes/33-21-3.json)与本目录归档一致。已正式提交 PR [#19320](https://github.com/unitaryfoundation/qldpc-challenge/pull/19320)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.033888578**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/63fd527a102615f4ed2e60df1ea7c25b977f33a6/codes/33-21-3.json)与本目录归档一致。已正式提交 PR [#19320](https://github.com/unitaryfoundation/qldpc-challenge/pull/19320)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.033888578**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52677795620)**。[官方回执](evidence/official-receipt.json)记录了 4,344,000 次快速 RIS 试验和 50,000 次轨道折叠试验，未找到重量低于三的逻辑错误。官方判定该码推进了双层 CSS 分区的前沿。回执提示抽样深度差异。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 33 个物理比特编码 21 个逻辑比特，码距为 3。与[已有的 31 比特 CSS 码](https://github.com/unitaryfoundation/qldpc-challenge/blob/857a975c96c1084ee5056de52bff90b26d04ea58/codes/31-21-3.json)相比，增加两个物理比特，将最大校验重量从 16 降到 12。十二个校验都重 12，投影到双层平面上的近邻图在每个校验内删去任意一条近邻边后仍连通。
 

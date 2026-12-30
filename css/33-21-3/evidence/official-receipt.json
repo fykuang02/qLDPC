@@ -1,0 +1,109 @@
+{
+  "receipt_version": "1",
+  "submission": {
+    "path": "codes/33-21-3.json",
+    "sha256": "35aa035da7076db4ac82069e958c81d0b9ee47e0184362db6717a8622892cc71",
+    "pull_request": 19320,
+    "pr_author": "fykuang02",
+    "base_sha": "0e47dd1ae85cbf5fefdd528b9d11364068f0f7ea",
+    "head_sha": "63fd527a102615f4ed2e60df1ea7c25b977f33a6"
+  },
+  "trusted_validation": {
+    "verifier_commit": "0e47dd1ae85cbf5fefdd528b9d11364068f0f7ea",
+    "validator_source_sha256": "ee43ae99ef58000f5ef11e05c2753f74e33416947f661c58a2126ea1c6fe6a52",
+    "validator_seed": 2141835165,
+    "structural_result": "passed",
+    "distance_gate": {
+      "refuted": false,
+      "seed": 2141835165,
+      "seeds": [],
+      "trials": 0,
+      "budget_seconds": 0.0,
+      "deep": true,
+      "fast_trials": 4344000,
+      "fast_target": 4344000,
+      "fast_seconds": 5400.0,
+      "fast_alone": true,
+      "structural_trials": 0,
+      "fold_partitions": 1,
+      "fold_trials": 50000,
+      "pure_type": null,
+      "stabilizer_words": 0,
+      "sisyphus": {
+        "sides": [],
+        "seconds_per_side": 0.0,
+        "search_seconds": 0.0,
+        "steps": 0,
+        "version": null,
+        "rejected": 0,
+        "failed": null
+      },
+      "ris_replaced": false,
+      "sisyphus_second": {
+        "sides": [],
+        "failed": null
+      },
+      "short_circuited_by": null,
+      "methods": [
+        "orbit-fold",
+        "RIS-fast"
+      ],
+      "diff_class": "new",
+      "diff_reason": "no base counterpart"
+    }
+  },
+  "computed": {
+    "n": 33,
+    "k": 21,
+    "d": 3,
+    "family": "other",
+    "weight_class": "weight-9plus",
+    "locality_class": "local-2d-bilayer",
+    "fingerprint": "cbf3faaf0a6e8c92",
+    "signature": "c7a008428cf6cb24"
+  },
+  "deduplication": {
+    "exact_duplicate_of": null,
+    "wl_equivalent_of": null
+  },
+  "frontier": {
+    "board_advancing": true,
+    "cell": [
+      "weight-9plus",
+      "local-2d-bilayer"
+    ],
+    "dominated_by": []
+  },
+  "provenance": {
+    "authors": {
+      "value": [
+        "@fykuang02"
+      ],
+      "status": "self_reported"
+    },
+    "contributors": {
+      "value": [],
+      "status": "self_reported"
+    },
+    "model": {
+      "value": "GPT-6",
+      "status": "self_reported"
+    },
+    "harness": {
+      "value": "Codex",
+      "status": "self_reported"
+    },
+    "novelty": {
+      "value": null,
+      "status": "self_reported"
+    }
+  },
+  "routing": {
+    "status": "eligible_under_current_checks",
+    "reasons": [
+      "search depth beside dominated peers: this claim 1,000,000 samples; peers (samples survived): 35-17-3 (d=3) 20,000,000, 35-18-3 (d=3) 20,000,000, 36-19-3 (d=3) 20,000,000; 12 peer(s) record no depth and are left out -- shallow relative to peer (more than 10x); search deeper before relying on d",
+      "advances the weight-9plus x local-2d-bilayer board",
+      "literature novelty UNVERIFIED"
+    ]
+  }
+}
