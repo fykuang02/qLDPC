@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Local verification passed. Submission pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/a35970440c9ae1e63fbc773f60890fce6afcf2b9/codes/44-32-3.json) matches this archive. PR [#19431](https://github.com/unitaryfoundation/qldpc-challenge/pull/19431) is open for review. The official listing is pending. The local bilayer geometric score is **0.038729245**. Local checks passed and official verification is pending.
 
 This design encodes 32 logical qubits in 44 physical qubits. Filling the last vacancy of the [43-qubit site pattern](../43-31-3/README.md) gives 22 doubly occupied sites. Assigning the perimeter first and then exchanging columns in groups preserved commutation and improved double-error recovery at the same ideal diameter.
 
