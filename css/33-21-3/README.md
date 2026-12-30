@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  Local checks passed. The bilayer geometric score from the selected coordinates is **0.033888578**.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/63fd527a102615f4ed2e60df1ea7c25b977f33a6/codes/33-21-3.json) matches this archive. PR [#19320](https://github.com/unitaryfoundation/qldpc-challenge/pull/19320) is open for review. The official listing is pending. The local bilayer geometric score is **0.033888578**. Local checks passed and official verification is pending.
 
 This design encodes 21 logical qubits in 33 physical qubits at distance three. Compared with the [31-qubit CSS entry](https://github.com/unitaryfoundation/qldpc-challenge/blob/857a975c96c1084ee5056de52bff90b26d04ea58/codes/31-21-3.json), two more physical qubits reduce the maximum check weight from sixteen to twelve. Each of the twelve checks has weight twelve. Its projected nearest-neighbor graph stays connected after any single edge deletion.
 
