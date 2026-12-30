@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/7117b077ac004023770bfc229e46756826d91594/codes/32-20-4-b.json)与本目录归档一致。已正式提交 PR [#19305](https://github.com/unitaryfoundation/qldpc-challenge/pull/19305)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.059162470**。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/7117b077ac004023770bfc229e46756826d91594/codes/32-20-4-b.json)与本目录归档一致。PR [#19305](https://github.com/unitaryfoundation/qldpc-challenge/pull/19305) 已合并，[合并文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/a6f780ba7186b92be43efcf1ea9ec70f9478516c/codes/32-20-4-b.json)与投稿文件一致。[官网记录](https://qecchallenge.com/codes/32-20-4-b.html)显示 **g = 0.0592**，r = 3.6057。官方索引将码距 4 标记为 `exact`。按投稿坐标计算的双层几何分为 **0.059162470**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52667257091)**。[官方回执](evidence/official-receipt.json)记录了 4,326,000 次快速 RIS 试验，未找到重量低于四的逻辑错误。官方判定该码推进了双层 CSS 分区的前沿。回执提示本码与 `32-20-4.json` 的 WL 签名相同。[复核行空间交集](scripts/compare.py)可得，本码的 X、Z 行空间交集维数为 1，已有记录为 2。比特置换或交换 X、Z 两侧均保持这个维数。回执还提示抽样深度差异。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
