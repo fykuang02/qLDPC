@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/38db17ab6754386008eb5a63fbf593cd11ee99bb/codes/48-36-3.json)与本目录归档一致。已正式提交 PR [#19488](https://github.com/unitaryfoundation/qldpc-challenge/pull/19488)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.026366365**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/38db17ab6754386008eb5a63fbf593cd11ee99bb/codes/48-36-3.json)与本目录归档一致。已正式提交 PR [#19488](https://github.com/unitaryfoundation/qldpc-challenge/pull/19488)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.026366365**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52831874269)**。[官方回执](evidence/official-receipt.json)记录了 4,614,000 次快速 RIS 试验，未找到重量低于三的逻辑错误。轨道折叠试验次数为 0。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 48 个物理比特编码 36 个逻辑比特。它用满了[47 比特码](../47-35-3/README.zh-CN.md)布局的最后一个空位，保留 24 个站点和理想校验直径 4。直接给原矩阵各加一列会破坏对易性。这里重新选择列集，并在站点之间重新配对。
 
