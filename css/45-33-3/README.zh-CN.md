@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　本地验证通过，待投稿。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/0c271f8d078410f28b0c82ffe07ef0a6318b3048/codes/45-33-3.json)与本目录归档一致。已正式提交 PR [#19453](https://github.com/unitaryfoundation/qldpc-challenge/pull/19453)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.039051989**。本地验证已通过，等待官方验证。
 
 这个码用 45 个物理比特编码 33 个逻辑比特。[44 比特码](../44-32-3/README.zh-CN.md)的 22 个站点已经全部双占。新增一个站点后，若继续要求两侧都按中心反演排布，外围有些位置就找不到合适的列。把两侧的外围分开安排，再求解每个双占站内两列的顺序，可以保持原来的理想直径。
 
