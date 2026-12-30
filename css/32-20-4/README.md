@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/7117b077ac004023770bfc229e46756826d91594/codes/32-20-4-b.json) matches this archive. PR [#19305](https://github.com/unitaryfoundation/qldpc-challenge/pull/19305) is open for review. The official listing is pending. The local bilayer geometric score is **0.059162470**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/7117b077ac004023770bfc229e46756826d91594/codes/32-20-4-b.json) matches this archive. PR [#19305](https://github.com/unitaryfoundation/qldpc-challenge/pull/19305) is open for review. The official listing is pending. The local bilayer geometric score is **0.059162470**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52667257091).** The [official receipt](evidence/official-receipt.json) records 4,326,000 fast RIS trials with no refutation. The verifier classified the entry as advancing the bilayer CSS frontier. The receipt flags a shared WL signature with `32-20-4.json`. The [row-space check](scripts/compare.py) gives an X/Z intersection dimension of one here and two in the existing entry. A qubit permutation or exchange of the two sides preserves that dimension. The receipt also flags sampling depth. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes twenty logical qubits in 32 physical qubits at distance four. Each of 16 planar sites holds two qubits on separate layers. All twelve checks have weight 16. Projecting each check onto its sites gives a nearest-neighbor graph that stays connected after any single edge deletion.
 
