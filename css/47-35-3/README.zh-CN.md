@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　本地验证通过，待投稿。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/3b111a6d20d9f09ed79db154ffc3c0b30ab0f2ce/codes/47-35-3.json)与本目录归档一致。已正式提交 PR [#19465](https://github.com/unitaryfoundation/qldpc-challenge/pull/19465)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.026179369**。本地验证已通过，等待官方验证。
 
 这个码用 47 个物理比特编码 35 个逻辑比特。[46 比特码](../46-34-3/README.zh-CN.md)的 23 个站点都已经双占。增加一个单占站后，校验直径至少要从 $\sqrt{13}$ 增到 4，才能在单位三角格上满足最大校验重量 20。我们重新安排了 24 个站点，选定矩阵的 12 个校验各自删去任意一条近邻边后仍连通。
 
