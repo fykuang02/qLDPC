@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/3b111a6d20d9f09ed79db154ffc3c0b30ab0f2ce/codes/47-35-3.json) matches this archive. PR [#19465](https://github.com/unitaryfoundation/qldpc-challenge/pull/19465) is open for review. The official listing is pending. The local bilayer geometric score is **0.026179369**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/3b111a6d20d9f09ed79db154ffc3c0b30ab0f2ce/codes/47-35-3.json) matches this archive. PR [#19465](https://github.com/unitaryfoundation/qldpc-challenge/pull/19465) is open for review. The official listing is pending. The local bilayer geometric score is **0.026179369**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52821318965).** The [official receipt](evidence/official-receipt.json) records 4,596,000 fast RIS trials with no refutation. The orbit-fold trial count was 0. The verifier classified the entry as advancing the bilayer CSS frontier. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 35 logical qubits in 47 physical qubits. The [46-qubit layout](../46-34-3/README.md) fills all 23 sites. Adding a singleton raises the minimum check diameter from $\sqrt{13}$ to four on the unit triangular lattice at check cap 20. We redesigned the patch. Every projected check remains connected after deleting any one nearest-neighbor edge.
 
