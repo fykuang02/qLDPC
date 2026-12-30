@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　已通过本地验证，双层几何分本地测算为 **0.059162470**。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/7117b077ac004023770bfc229e46756826d91594/codes/32-20-4-b.json)与本目录归档一致。已正式提交 PR [#19305](https://github.com/unitaryfoundation/qldpc-challenge/pull/19305)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.059162470**。本地验证已通过，等待官方验证。
 
 这个码用 32 个物理比特编码 20 个逻辑比特，码距为 4。我们在两个平面层上各放 16 个比特。同一位置的两个比特分属不同层。12 个校验的重量都是 16，每个校验投影到平面的近邻图在删去任意一条边后仍连通。
 
