@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/a35970440c9ae1e63fbc773f60890fce6afcf2b9/codes/44-32-3.json)与本目录归档一致。已正式提交 PR [#19431](https://github.com/unitaryfoundation/qldpc-challenge/pull/19431)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.038729245**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/a35970440c9ae1e63fbc773f60890fce6afcf2b9/codes/44-32-3.json)与本目录归档一致。已正式提交 PR [#19431](https://github.com/unitaryfoundation/qldpc-challenge/pull/19431)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.038729245**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52782702455)**。[官方回执](evidence/official-receipt.json)记录了 4,542,000 次快速 RIS 试验，未找到重量低于三的逻辑错误。本次未运行轨道折叠试验。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 44 个物理比特编码 32 个逻辑比特。与[43 比特码](../43-31-3/README.zh-CN.md)相比，最后一个空位也放入了比特。要让 22 个双占站都保持紧凑，可以先固定外围，再把校验矩阵的列成组交换。这样既保持对易，又能在不增加直径的情况下纠正更多双错。
 
