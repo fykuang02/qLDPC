@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/ff92bd94875495fad7a8a8a5c1933b59f117cf80/codes/42-30-3-b.json)与本目录归档一致。已正式提交 PR [#19412](https://github.com/unitaryfoundation/qldpc-challenge/pull/19412)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.038038047**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/ff92bd94875495fad7a8a8a5c1933b59f117cf80/codes/42-30-3-b.json)与本目录归档一致。已正式提交 PR [#19412](https://github.com/unitaryfoundation/qldpc-challenge/pull/19412)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.038038047**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52761830808)**。[官方回执](evidence/official-receipt.json)记录了 4,506,000 次快速 RIS 试验和 50,000 次轨道折叠试验，未找到重量低于三的逻辑错误。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 42 个物理比特编码 30 个逻辑比特。相比[上轮 41 比特码](../41-29-3/README.zh-CN.md)，新增比特填满最后一个空位，理想三角格最大校验直径仍为 $\sqrt{13}$，每条校验从十六个比特增加到十七个。QEC Challenge 已有 [@mathysrennela 的同参数码](https://github.com/unitaryfoundation/qldpc-challenge/blob/6ed2d5396b08f2b073f0f97bed6e2493f4c869b2/codes/42-30-3.json)，其最大校验重为 21，未附布局。本目录记录独立构造，竞赛文件名为 `42-30-3-b.json`。
 
