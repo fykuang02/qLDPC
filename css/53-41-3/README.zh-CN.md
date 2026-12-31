@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/d79aef73e444892b19407b64bb38812cd10714a5/codes/53-41-3.json)与本目录归档一致。已正式提交 PR [#19731](https://github.com/unitaryfoundation/qldpc-challenge/pull/19731)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.019284947**。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/d79aef73e444892b19407b64bb38812cd10714a5/codes/53-41-3.json)与本目录归档一致。PR [#19731](https://github.com/unitaryfoundation/qldpc-challenge/pull/19731) 已合并，[合并文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/11365c3863fd98d786a5610cb34d0977c74e7dea/codes/53-41-3.json)与投稿文件一致。[官网记录](https://qecchallenge.com/codes/53-41-3.html)显示 **g = 0.0193**，r = 4.359。官方索引将码距 3 标记为 `exact`。按投稿坐标计算的双层几何分为 **0.019284947**。
 
 **[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52999582799)**。[官方回执](evidence/official-receipt.json)记录了 4,704,000 次快速 RIS 试验，未找到重量低于三的逻辑错误。轨道折叠试验次数为 0。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
