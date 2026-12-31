@@ -4,7 +4,7 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　本地验证通过，待投稿。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/c83832c24350cb922dbebc06132d592e6814160b/codes/52-40-3.json)与本目录归档一致。已正式提交 PR [#19730](https://github.com/unitaryfoundation/qldpc-challenge/pull/19730)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.019176739**。本地验证已通过，等待官方验证。
 
 这个码用 52 个物理比特编码 40 个逻辑比特，填满了[51 比特布局](../51-39-3/README.zh-CN.md)的最后一个空位，投影校验直径不变。直接在两侧各追加一列非零向量会破坏对易性，因此两侧列集和配对都重新构造。
 
