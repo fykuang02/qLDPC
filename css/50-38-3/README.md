@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · Huazhong University of Science and Technology · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/01608b86a74d3f46cad89ada2992ee6b0debbad9/codes/50-38-3.json) matches this archive. PR [#19684](https://github.com/unitaryfoundation/qldpc-challenge/pull/19684) is open for review. The official listing is pending. The local bilayer geometric score is **0.026717906**. Local checks passed and official verification is pending.
+**Competition record**  The [submitted file](https://github.com/unitaryfoundation/qldpc-challenge/blob/01608b86a74d3f46cad89ada2992ee6b0debbad9/codes/50-38-3.json) matches this archive. PR [#19684](https://github.com/unitaryfoundation/qldpc-challenge/pull/19684) is open for review. The official listing is pending. The local bilayer geometric score is **0.026717906**.
+
+**[CI passed](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52950024644).** The [official receipt](evidence/official-receipt.json) records 4,650,000 fast RIS trials with no refutation. The orbit-fold trial count was 0. The verifier classified the entry as advancing the bilayer CSS frontier. The analytic distance proof is independent of trial count. Literature priority remains unverified.
 
 This design encodes 38 logical qubits in 50 physical qubits. The [49-qubit code](../49-37-3/README.md) used 25 sites and two layers. We keep those limits and fill every site. Changing the six-bit labels and their pairing keeps maximum check weight 22 and ideal diameter four.
 
