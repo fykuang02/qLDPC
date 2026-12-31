@@ -56,6 +56,8 @@ STUDIES = (
     ("css/48-36-3", "scripts/decoder.py"),
     ("css/49-37-3", "scripts/check.py"),
     ("css/49-37-3", "scripts/decoder.py"),
+    ("css/50-38-3", "scripts/check.py"),
+    ("css/50-38-3", "scripts/decoder.py"),
     ("css/17-7-3", "scripts/check_bounds.py"),
     ("css/17-7-3", "scripts/layout.py"),
     ("css/17-7-3", "scripts/decoder.py"),
@@ -191,6 +193,11 @@ def verify_pr(folder, pr, sha, digest):
 def main():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
+    for readme in (ROOT / "css").glob("*/README*.md"):
+        n = readme.parent.name.split("-")[0]
+        for line in readme.read_text(encoding="utf-8").splitlines():
+            if line.startswith(r"$$P_{\rm fail}=1-\sum_"):
+                assert "^{" + n + "}" in line and "(1-p)^{" + n + "-" in line, readme
     paths = sorted(p for folder in ("data", "variants")
                    for p in (ROOT / "css").glob(f"*/{folder}/*.json")
                    if "checks" in json.loads(p.read_bytes()))
