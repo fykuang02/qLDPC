@@ -66,7 +66,7 @@ Seeds 500012 and 500205 gave the selected layout with 18,000 and 23,000 attempte
 
 The [weight spectra](data/spectra.json) follow from the stabilizer weight distributions. The [ten recovery tables](data/decoder-tables.json) use syndrome index $H_Xv+64H_Zu$ for $X^uZ^v$, with row zero as the low bit on each side. Ties use support order followed by letter order X, Y, Z. Each syndrome leader times the 4,096 stabilizers gives all successful errors in that syndrome. For successful counts $a_j$ by weight, the failure probability is
 
-$$P_{\rm fail}=1-\sum_{j=0}^{48}a_j(p/3)^j(1-p)^{48-j}.$$
+$$P_{\rm fail}=1-\sum_{j=0}^{49}a_j(p/3)^j(1-p)^{49-j}.$$
 
 Run the following from this directory with assertions enabled. The first two checks use only the standard library. The replay script rebuilds the ten archived examples. With `--full` it repeats all 22 matching streams, seven batches of grouped exchanges, the 1,307 marked shapes and the three layout comparisons for the selected matrices, omitting other exploratory layouts. Tested with Python 3.13.18, NumPy 2.4.6 and Numba 0.68.1. The plot requires Matplotlib.
 
