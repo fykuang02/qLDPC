@@ -4,7 +4,9 @@
 
 Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang02) · Solver
 
-**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/014db681ebf126b89671a1f084caf8475c3b7bac/codes/57-45-3.json)与本目录归档一致。已正式提交 PR [#19774](https://github.com/unitaryfoundation/qldpc-challenge/pull/19774)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.016110754**。本地验证已通过，等待官方验证。
+**竞赛记录**　[投稿文件](https://github.com/unitaryfoundation/qldpc-challenge/blob/014db681ebf126b89671a1f084caf8475c3b7bac/codes/57-45-3.json)与本目录归档一致。已正式提交 PR [#19774](https://github.com/unitaryfoundation/qldpc-challenge/pull/19774)，尚未合并。尚未确认官网上榜。按投稿坐标计算的双层几何分为 **0.016110754**。
+
+**[官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/53036891319)**。[官方回执](evidence/official-receipt.json)记录了 4,776,000 次快速 RIS 试验，未找到重量低于三的逻辑错误。轨道折叠试验次数为 0。官方判定该码推进了双层 CSS 分区的前沿。下文的码距证明独立于抽样次数。官方未核实文献首创性。
 
 这个码用 57 个物理比特编码 45 个逻辑比特。[之前的 56 比特码](../56-44-3/README.zh-CN.md)占满 28 个双层站点，本码另用第 29 个站点的一层。直接在两侧各追加一个非零列会破坏对易性，因此重新设计了配对。
 
