@@ -52,7 +52,7 @@ Feng-Yuan Kuang · 华中科技大学 · [@fykuang02](https://github.com/fykuang
 | [50 → 38，码距 3](css/50-38-3/README.zh-CN.md) | 22 | 初始版 653，选定版 **648** | [#19684](https://github.com/unitaryfoundation/qldpc-challenge/pull/19684) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52950024644) · [官网 g = 0.0267](https://qecchallenge.com/codes/50-38-3.html) |
 | [51 → 39，码距 3](css/51-39-3/README.zh-CN.md) | 23 | 初始版 684，选定版 **682** | [#19716](https://github.com/unitaryfoundation/qldpc-challenge/pull/19716) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52971617021) · [官网 g = 0.0191](https://qecchallenge.com/codes/51-39-3.html) |
 | [52 → 40，码距 3](css/52-40-3/README.zh-CN.md) | 24 | 初始版 726，选定版 **720** | [#19730](https://github.com/unitaryfoundation/qldpc-challenge/pull/19730) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52990437990) · [官网 g = 0.0192](https://qecchallenge.com/codes/52-40-3.html) |
-| [53 → 41，码距 3](css/53-41-3/README.zh-CN.md) | 24 | 初始版 782，选定版 **770** | [#19731](https://github.com/unitaryfoundation/qldpc-challenge/pull/19731) · 本地 g = 0.019284947 |
+| [53 → 41，码距 3](css/53-41-3/README.zh-CN.md) | 24 | 初始版 782，选定版 **770** | [#19731](https://github.com/unitaryfoundation/qldpc-challenge/pull/19731) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52999582799) · 本地 g = 0.019284947 |
 | [13 → 6](stabilizer/13-6-3/README.zh-CN.md) | 10 → 7 | 种子 122，上榜版 78，分属 77 个逻辑类 | [#18372](https://github.com/unitaryfoundation/qldpc-challenge/pull/18372) · [官网 g = 0.115](https://qecchallenge.com/codes/13-6-3.html) · [官方验证通过](https://github.com/unitaryfoundation/qldpc-challenge/actions/runs/52069761589) |
 
 ## 哪些指标已经达到最优？
